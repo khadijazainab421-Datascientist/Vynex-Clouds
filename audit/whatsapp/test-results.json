@@ -1,0 +1,1566 @@
+{
+  "planRecordsVerified": 380,
+  "distinctPlanMessages": 379,
+  "locationTabsChecked": 53,
+  "routesChecked": 174,
+  "internalRoutesChecked": 59,
+  "contactDraftInterceptedWithoutSending": true,
+  "mobileNavigationPassed": true,
+  "errors": [],
+  "routes": [
+    {
+      "route": "/",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 55,
+      "errors": []
+    },
+    {
+      "route": "/about",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 15,
+      "errors": []
+    },
+    {
+      "route": "/apps/bigbluebutton",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 26,
+      "errors": []
+    },
+    {
+      "route": "/apps/almalinux",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 26,
+      "errors": []
+    },
+    {
+      "route": "/apps/botting",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 26,
+      "errors": []
+    },
+    {
+      "route": "/apps/crm",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 26,
+      "errors": []
+    },
+    {
+      "route": "/apps/database",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 26,
+      "errors": []
+    },
+    {
+      "route": "/apps/emulator",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/debian",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 26,
+      "errors": []
+    },
+    {
+      "route": "/apps/docker",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 26,
+      "errors": []
+    },
+    {
+      "route": "/apps/ecommerce",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 26,
+      "errors": []
+    },
+    {
+      "route": "/apps/erp",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/forex",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 26,
+      "errors": []
+    },
+    {
+      "route": "/apps/moodle",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 26,
+      "errors": []
+    },
+    {
+      "route": "/apps/n8n",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 26,
+      "errors": []
+    },
+    {
+      "route": "/apps/odoo",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 26,
+      "errors": []
+    },
+    {
+      "route": "/apps/nodejs",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 26,
+      "errors": []
+    },
+    {
+      "route": "/apps/streaming",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 26,
+      "errors": []
+    },
+    {
+      "route": "/apps/tiktok",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 26,
+      "errors": []
+    },
+    {
+      "route": "/apps/ubuntu",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 26,
+      "errors": []
+    },
+    {
+      "route": "/apps/wireguard",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/colocation/1u-usa",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 23,
+      "errors": []
+    },
+    {
+      "route": "/colocation/2u-usa",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 23,
+      "errors": []
+    },
+    {
+      "route": "/colocation/full-rack-usa",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 23,
+      "errors": []
+    },
+    {
+      "route": "/contact",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 18,
+      "errors": []
+    },
+    {
+      "route": "/dedicated-servers",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/colocation/half-rack-usa",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 23,
+      "errors": []
+    },
+    {
+      "route": "/email/business",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 26,
+      "errors": []
+    },
+    {
+      "route": "/email/microsoft-365",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 26,
+      "errors": []
+    },
+    {
+      "route": "/email/google-workspace",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 26,
+      "errors": []
+    },
+    {
+      "route": "/hosting/cpanel",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 26,
+      "errors": []
+    },
+    {
+      "route": "/hosting/cloud-panel",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 26,
+      "errors": []
+    },
+    {
+      "route": "/privacy-policy",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 12,
+      "errors": []
+    },
+    {
+      "route": "/rdp/canada",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 52,
+      "errors": []
+    },
+    {
+      "route": "/rdp/australia",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 52,
+      "errors": []
+    },
+    {
+      "route": "/rdp/germany",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 52,
+      "errors": []
+    },
+    {
+      "route": "/rdp/dubai",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 52,
+      "errors": []
+    },
+    {
+      "route": "/rdp/pakistan",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 52,
+      "errors": []
+    },
+    {
+      "route": "/rdp/uk",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 52,
+      "errors": []
+    },
+    {
+      "route": "/rdp/singapore",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 52,
+      "errors": []
+    },
+    {
+      "route": "/rdp/windows-10",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 45,
+      "errors": []
+    },
+    {
+      "route": "/rdp/usa",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 52,
+      "errors": []
+    },
+    {
+      "route": "/sitemap",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 12,
+      "errors": []
+    },
+    {
+      "route": "/rdp/windows-server",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 52,
+      "errors": []
+    },
+    {
+      "route": "/refund-policy",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 12,
+      "errors": []
+    },
+    {
+      "route": "/ssl",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 21,
+      "errors": []
+    },
+    {
+      "route": "/terms-of-service",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 12,
+      "errors": []
+    },
+    {
+      "route": "/vps/australia",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 54,
+      "errors": []
+    },
+    {
+      "route": "/vps/canada",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 54,
+      "errors": []
+    },
+    {
+      "route": "/vps/cpanel",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 50,
+      "errors": []
+    },
+    {
+      "route": "/vps/dubai",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 54,
+      "errors": []
+    },
+    {
+      "route": "/vps/germany",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 54,
+      "errors": []
+    },
+    {
+      "route": "/vps/gpu",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 31,
+      "errors": []
+    },
+    {
+      "route": "/vps/linux",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 50,
+      "errors": []
+    },
+    {
+      "route": "/vps/pakistan",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 54,
+      "errors": []
+    },
+    {
+      "route": "/vps/singapore",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 20,
+      "errors": []
+    },
+    {
+      "route": "/vps/uk",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 54,
+      "errors": []
+    },
+    {
+      "route": "/apps/almalinux/australia",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/vps/usa",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 54,
+      "errors": []
+    },
+    {
+      "route": "/apps/almalinux/canada",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/almalinux/pakistan",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/vps/windows",
+      "checkedWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "whatsappLinks": 52,
+      "errors": []
+    },
+    {
+      "route": "/apps/almalinux/uk",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/almalinux/usa",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/bigbluebutton/australia",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/bigbluebutton/pakistan",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/bigbluebutton/canada",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/bigbluebutton/uk",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/bigbluebutton/usa",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/botting/australia",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/botting/canada",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/botting/pakistan",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/botting/uk",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/botting/usa",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/centos",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/crm/australia",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/crm/canada",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/crm/pakistan",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/crm/uk",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/crm/usa",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/database/australia",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/database/canada",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/database/pakistan",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/database/uk",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/database/usa",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/debian/australia",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/debian/canada",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/debian/pakistan",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/debian/uk",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/debian/usa",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/docker/australia",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/docker/canada",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/docker/pakistan",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/docker/uk",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/docker/usa",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/ecommerce/australia",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/ecommerce/canada",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/ecommerce/pakistan",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/ecommerce/uk",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/ecommerce/usa",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/fedora",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/forex/australia",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/forex/canada",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/forex/pakistan",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/forex/uk",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/forex/usa",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/moodle/australia",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/moodle/canada",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/moodle/pakistan",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/moodle/uk",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/moodle/usa",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/n8n/australia",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/n8n/canada",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/n8n/pakistan",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/n8n/uk",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/n8n/usa",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/nodejs/australia",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/nodejs/canada",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/nodejs/pakistan",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/nodejs/uk",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/nodejs/usa",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/odoo/australia",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/odoo/canada",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/odoo/pakistan",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/odoo/uk",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/odoo/usa",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/rocky",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/social-media",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/streaming/australia",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/streaming/canada",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/streaming/pakistan",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/streaming/uk",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/streaming/usa",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/tiktok/australia",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/tiktok/canada",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/tiktok/pakistan",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/tiktok/uk",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/tiktok/usa",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/ubuntu/australia",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/ubuntu/canada",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/ubuntu/pakistan",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/ubuntu/uk",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/ubuntu/usa",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/woocommerce",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/apps/wordpress",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/email/business/australia",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/email/business/canada",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/email/business/pakistan",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/email/business/uk",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/email/business/usa",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/email/google-workspace/australia",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/email/google-workspace/canada",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/email/google-workspace/pakistan",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/email/google-workspace/uk",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/email/google-workspace/usa",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/email/microsoft-365/australia",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/email/microsoft-365/canada",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/email/microsoft-365/pakistan",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/email/microsoft-365/uk",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/email/microsoft-365/usa",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/hosting/cloud-panel/australia",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/hosting/cloud-panel/canada",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/hosting/cloud-panel/pakistan",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/hosting/cloud-panel/uk",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/hosting/cloud-panel/usa",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/hosting/cpanel/australia",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/hosting/cpanel/canada",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/hosting/cpanel/pakistan",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/hosting/cpanel/uk",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/hosting/cpanel/usa",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/rdp/uae",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/rdp/windows-11",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/vps/cloudlinux",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    },
+    {
+      "route": "/vps/uae",
+      "checkedWidths": [
+        390
+      ],
+      "whatsappLinks": 17,
+      "errors": []
+    }
+  ]
+}

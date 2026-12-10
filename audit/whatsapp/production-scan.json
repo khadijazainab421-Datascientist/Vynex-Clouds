@@ -1,0 +1,34 @@
+{
+  "filesScanned": 524,
+  "roots": [
+    "src",
+    "public",
+    "dist"
+  ],
+  "patterns": {
+    "legacy_destination": "my\\.vynex\\.pk|whmcs|mailto:|tel:|cart\\.php|clientarea\\.php|submitticket\\.php",
+    "legacy_brand": "Vynex (?:Hosting|Technologies|Solutions)|VYNEX (?:HOSTING|TECHNOLOGIES|SOLUTIONS)",
+    "backend_endpoint": "https?://[^\\s\"<>]+/api/|/api/(?:auth|checkout|payment)|stripe\\.com|paypal\\.com"
+  },
+  "findings": {
+    "legacy_destination": [
+      {
+        "file": "dist/assets/index-nsxrzcMp.js",
+        "matches": [
+          "tel:"
+        ]
+      }
+    ]
+  },
+  "htmlRoutes": 174,
+  "note": "Historical archives and previous deliverables excluded. Product descriptions mentioning databases, email hosting or hosted control panels are retained, not application integrations.",
+  "reviewedFalsePositives": [
+    {
+      "file": "dist/assets/index-nsxrzcMp.js",
+      "match": "tel:",
+      "reason": "React built-in supported input-type map: tel:!0. Not a telephone URL or website contact action."
+    }
+  ],
+  "actionableFindings": [],
+  "postPricingRefreshActionableFindings": []
+}

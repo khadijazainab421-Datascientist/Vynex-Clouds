@@ -1,0 +1,23 @@
+{
+  "stack": "React 19 + Vite 6; custom Playwright prerendering",
+  "packageJson": "original, unchanged, archive root",
+  "packageLock": "original valid lockfile, archive root; fresh npm ci passed",
+  "npmCi": "passed, 21 packages installed, 0 vulnerabilities reported",
+  "productionBuild": "passed, 174 prerendered routes",
+  "devServer": "passed, homepage rendered, 4 plan cards, no page errors",
+  "regression": {
+    "routes": 174,
+    "planRecords": 380,
+    "locationTabs": 53,
+    "internalRoutes": 59,
+    "errors": []
+  },
+  "knownMissingImages": [
+    "wordpress-vps.png",
+    "woocommerce-vps.png",
+    "social-media-vps.png"
+  ],
+  "netlify": "source config included; no remote deployment performed",
+  "nodeTested": "20.20.2",
+  "nodeConfigured": "22"
+}

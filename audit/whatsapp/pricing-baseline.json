@@ -1,0 +1,8913 @@
+[
+  {
+    "path": "/",
+    "tab": "default",
+    "name": "Starter VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/",
+    "tab": "default",
+    "name": "Business VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/",
+    "tab": "default",
+    "name": "Professional VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/",
+    "tab": "default",
+    "name": "Enterprise VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/",
+    "tab": "Pakistan VPS",
+    "name": "Starter VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/",
+    "tab": "Pakistan VPS",
+    "name": "Business VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/",
+    "tab": "Pakistan VPS",
+    "name": "Professional VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/",
+    "tab": "Pakistan VPS",
+    "name": "Enterprise VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/",
+    "tab": "USA VPS",
+    "name": "Starter VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/",
+    "tab": "USA VPS",
+    "name": "Business VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/",
+    "tab": "USA VPS",
+    "name": "Professional VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/",
+    "tab": "USA VPS",
+    "name": "Enterprise VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/",
+    "tab": "UK VPS",
+    "name": "Starter VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/",
+    "tab": "UK VPS",
+    "name": "Business VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/",
+    "tab": "UK VPS",
+    "name": "Professional VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/",
+    "tab": "UK VPS",
+    "name": "Enterprise VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/",
+    "tab": "Australia VPS",
+    "name": "Starter VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "1 vCPU Cores",
+      "25 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/",
+    "tab": "Australia VPS",
+    "name": "Business VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "40 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/",
+    "tab": "Australia VPS",
+    "name": "Professional VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "60 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "5,600",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/",
+    "tab": "Australia VPS",
+    "name": "Enterprise VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "6 vCPU Cores",
+      "120 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "8,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/",
+    "tab": "Canada VPS",
+    "name": "Starter VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/",
+    "tab": "Canada VPS",
+    "name": "Business VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "3 vCPU Cores",
+      "35 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/",
+    "tab": "Canada VPS",
+    "name": "Professional VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "55 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "5,200",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/",
+    "tab": "Canada VPS",
+    "name": "Enterprise VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "110 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "7,400",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/almalinux",
+    "tab": "default",
+    "name": "Starter AlmaLinux VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage",
+      "1 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "AlmaLinux Pre-installed",
+      "SSH Access",
+      "99.9% Uptime",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/almalinux",
+    "tab": "default",
+    "name": "Business AlmaLinux VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage",
+      "2 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "AlmaLinux Pre-installed",
+      "SSH Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/almalinux",
+    "tab": "default",
+    "name": "Professional AlmaLinux VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage",
+      "4 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "AlmaLinux Pre-installed",
+      "SSH Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/apps/almalinux",
+    "tab": "default",
+    "name": "Enterprise AlmaLinux VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage",
+      "8 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "AlmaLinux Pre-installed",
+      "SSH Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/bigbluebutton",
+    "tab": "default",
+    "name": "Starter BigBlueButton VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "40 GB NVMe Storage",
+      "2 TB Bandwidth"
+    ],
+    "features": [
+      "BigBlueButton Pre-installed",
+      "5-10 Concurrent Users",
+      "Free SSL & TURN Server",
+      "Full Root Access",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/bigbluebutton",
+    "tab": "default",
+    "name": "Business BigBlueButton VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "80 GB NVMe Storage",
+      "4 TB Bandwidth"
+    ],
+    "features": [
+      "BigBlueButton Pre-installed",
+      "15-30 Concurrent Users",
+      "Free SSL & TURN Server",
+      "Full Root Access",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/bigbluebutton",
+    "tab": "default",
+    "name": "Professional BigBlueButton VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "160 GB NVMe Storage",
+      "8 TB Bandwidth"
+    ],
+    "features": [
+      "BigBlueButton Pre-installed",
+      "50-100 Concurrent Users",
+      "Free SSL & TURN Server",
+      "Full Root Access",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/apps/bigbluebutton",
+    "tab": "default",
+    "name": "Enterprise BigBlueButton VPS",
+    "location": "",
+    "specs": [
+      "32 GB RAM",
+      "12 vCPU Cores",
+      "320 GB NVMe Storage",
+      "16 TB Bandwidth"
+    ],
+    "features": [
+      "BigBlueButton Pre-installed",
+      "100-200 Concurrent Users",
+      "Free SSL & TURN Server",
+      "Full Root Access",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "12,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/botting",
+    "tab": "default",
+    "name": "Starter Botting VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage",
+      "1 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Windows or Linux",
+      "24/7 Uptime",
+      "Python / Node.js Ready",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/botting",
+    "tab": "default",
+    "name": "Business Botting VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage",
+      "2 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Windows or Linux",
+      "24/7 Uptime",
+      "Python / Node.js Ready",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/botting",
+    "tab": "default",
+    "name": "Professional Botting VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage",
+      "4 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Windows or Linux",
+      "24/7 Uptime",
+      "Python / Node.js Ready",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/apps/botting",
+    "tab": "default",
+    "name": "Enterprise Botting VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage",
+      "8 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Windows or Linux",
+      "24/7 Uptime",
+      "Python / Node.js Ready",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/crm",
+    "tab": "default",
+    "name": "Starter CRM VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage",
+      "1 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "CRM Pre-installed",
+      "MySQL / PostgreSQL Ready",
+      "99.9% Uptime",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/crm",
+    "tab": "default",
+    "name": "Business CRM VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage",
+      "2 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "CRM Pre-installed",
+      "MySQL / PostgreSQL Ready",
+      "99.9% Uptime",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/crm",
+    "tab": "default",
+    "name": "Professional CRM VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage",
+      "4 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "CRM Pre-installed",
+      "MySQL / PostgreSQL Ready",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/apps/crm",
+    "tab": "default",
+    "name": "Enterprise CRM VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage",
+      "8 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "CRM Pre-installed",
+      "MySQL / PostgreSQL Ready",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/database",
+    "tab": "default",
+    "name": "Starter Database VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage",
+      "1 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Database Pre-installed",
+      "SSH Access",
+      "99.9% Uptime",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/database",
+    "tab": "default",
+    "name": "Business Database VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage",
+      "2 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Database Pre-installed",
+      "SSH Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/database",
+    "tab": "default",
+    "name": "Professional Database VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage",
+      "4 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Database Pre-installed",
+      "SSH Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/apps/database",
+    "tab": "default",
+    "name": "Enterprise Database VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage",
+      "8 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Database Pre-installed",
+      "SSH Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/debian",
+    "tab": "default",
+    "name": "Starter Debian VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage",
+      "1 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Debian Pre-installed",
+      "SSH Access",
+      "99.9% Uptime",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/debian",
+    "tab": "default",
+    "name": "Business Debian VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage",
+      "2 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Debian Pre-installed",
+      "SSH Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/debian",
+    "tab": "default",
+    "name": "Professional Debian VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage",
+      "4 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Debian Pre-installed",
+      "SSH Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/apps/debian",
+    "tab": "default",
+    "name": "Enterprise Debian VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage",
+      "8 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Debian Pre-installed",
+      "SSH Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/docker",
+    "tab": "default",
+    "name": "Starter Docker VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage",
+      "1 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Docker Pre-installed",
+      "Docker Compose Ready",
+      "99.9% Uptime",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/docker",
+    "tab": "default",
+    "name": "Business Docker VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage",
+      "2 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Docker Pre-installed",
+      "Docker Compose Ready",
+      "99.9% Uptime",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/docker",
+    "tab": "default",
+    "name": "Professional Docker VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage",
+      "4 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Docker Pre-installed",
+      "Docker Compose Ready",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/apps/docker",
+    "tab": "default",
+    "name": "Enterprise Docker VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage",
+      "8 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Docker Pre-installed",
+      "Docker Compose Ready",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/ecommerce",
+    "tab": "default",
+    "name": "Starter eCommerce VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage",
+      "1 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "WooCommerce / PrestaShop Ready",
+      "Free SSL Certificate",
+      "99.9% Uptime",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/ecommerce",
+    "tab": "default",
+    "name": "Business eCommerce VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage",
+      "2 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "WooCommerce / PrestaShop Ready",
+      "Free SSL Certificate",
+      "99.9% Uptime",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/ecommerce",
+    "tab": "default",
+    "name": "Professional eCommerce VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage",
+      "4 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "WooCommerce / PrestaShop Ready",
+      "Free SSL Certificate",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/apps/ecommerce",
+    "tab": "default",
+    "name": "Enterprise eCommerce VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage",
+      "8 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "WooCommerce / PrestaShop Ready",
+      "Free SSL Certificate",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/forex",
+    "tab": "default",
+    "name": "Starter Forex VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "30 GB SSD Storage",
+      "1 TB Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "MT4 / MT5 Pre-installed",
+      "99.9% Uptime SLA",
+      "Low Latency Routing",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/forex",
+    "tab": "default",
+    "name": "Business Forex VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "60 GB SSD Storage",
+      "2 TB Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "MT4 / MT5 Pre-installed",
+      "99.9% Uptime SLA",
+      "Low Latency Routing",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/forex",
+    "tab": "default",
+    "name": "Professional Forex VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "100 GB SSD Storage",
+      "4 TB Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "MT4 / MT5 Pre-installed",
+      "99.9% Uptime SLA",
+      "Low Latency Routing",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/apps/forex",
+    "tab": "default",
+    "name": "Enterprise Forex VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "200 GB SSD Storage",
+      "8 TB Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "MT4 / MT5 Pre-installed",
+      "99.9% Uptime SLA",
+      "Low Latency Routing",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/moodle",
+    "tab": "default",
+    "name": "Starter Moodle VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage",
+      "1 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Moodle Pre-installed",
+      "LAMP Stack Ready",
+      "99.9% Uptime",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/moodle",
+    "tab": "default",
+    "name": "Business Moodle VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage",
+      "2 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Moodle Pre-installed",
+      "LAMP Stack Ready",
+      "99.9% Uptime",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/moodle",
+    "tab": "default",
+    "name": "Professional Moodle VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage",
+      "4 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Moodle Pre-installed",
+      "LAMP Stack Ready",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/apps/moodle",
+    "tab": "default",
+    "name": "Enterprise Moodle VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage",
+      "8 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Moodle Pre-installed",
+      "LAMP Stack Ready",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/n8n",
+    "tab": "default",
+    "name": "Starter n8n VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage",
+      "1 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "n8n Pre-installed",
+      "Docker Ready",
+      "99.9% Uptime",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/n8n",
+    "tab": "default",
+    "name": "Business n8n VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage",
+      "2 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "n8n Pre-installed",
+      "Docker Ready",
+      "99.9% Uptime",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/n8n",
+    "tab": "default",
+    "name": "Professional n8n VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage",
+      "4 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "n8n Pre-installed",
+      "Docker Ready",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/apps/n8n",
+    "tab": "default",
+    "name": "Enterprise n8n VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage",
+      "8 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "n8n Pre-installed",
+      "Docker Ready",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/nodejs",
+    "tab": "default",
+    "name": "Starter Node.js VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage",
+      "1 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Node.js Pre-installed",
+      "99.9% Uptime",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/nodejs",
+    "tab": "default",
+    "name": "Business Node.js VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage",
+      "2 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Node.js Pre-installed",
+      "99.9% Uptime",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/nodejs",
+    "tab": "default",
+    "name": "Professional Node.js VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage",
+      "4 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Node.js Pre-installed",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/apps/nodejs",
+    "tab": "default",
+    "name": "Enterprise Node.js VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage",
+      "8 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Node.js Pre-installed",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/odoo",
+    "tab": "default",
+    "name": "Starter Odoo VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage",
+      "1 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Odoo Pre-installed",
+      "PostgreSQL Ready",
+      "99.9% Uptime",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/odoo",
+    "tab": "default",
+    "name": "Business Odoo VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage",
+      "2 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Odoo Pre-installed",
+      "PostgreSQL Ready",
+      "99.9% Uptime",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/odoo",
+    "tab": "default",
+    "name": "Professional Odoo VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage",
+      "4 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Odoo Pre-installed",
+      "PostgreSQL Ready",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/apps/odoo",
+    "tab": "default",
+    "name": "Enterprise Odoo VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage",
+      "8 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Odoo Pre-installed",
+      "PostgreSQL Ready",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/streaming",
+    "tab": "default",
+    "name": "Starter Streaming VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage",
+      "2 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Icecast / Shoutcast Ready",
+      "Unmetered Listener Slots",
+      "99.9% Uptime",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/streaming",
+    "tab": "default",
+    "name": "Business Streaming VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "60 GB NVMe Storage",
+      "4 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Icecast / Shoutcast Ready",
+      "Unmetered Listener Slots",
+      "99.9% Uptime",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/streaming",
+    "tab": "default",
+    "name": "Professional Streaming VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "100 GB NVMe Storage",
+      "8 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Icecast / Shoutcast Ready",
+      "Unmetered Listener Slots",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/apps/streaming",
+    "tab": "default",
+    "name": "Enterprise Streaming VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "200 GB NVMe Storage",
+      "16 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Icecast / Shoutcast Ready",
+      "Unmetered Listener Slots",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/tiktok",
+    "tab": "default",
+    "name": "Starter Social Media VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage",
+      "1 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Windows or Linux",
+      "Residential-Style IPs Available",
+      "99.9% Uptime",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/tiktok",
+    "tab": "default",
+    "name": "Business Social Media VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage",
+      "2 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Windows or Linux",
+      "Residential-Style IPs Available",
+      "99.9% Uptime",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/tiktok",
+    "tab": "default",
+    "name": "Professional Social Media VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage",
+      "4 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Windows or Linux",
+      "Residential-Style IPs Available",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/apps/tiktok",
+    "tab": "default",
+    "name": "Enterprise Social Media VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage",
+      "8 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Windows or Linux",
+      "Residential-Style IPs Available",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/ubuntu",
+    "tab": "default",
+    "name": "Starter Ubuntu VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage",
+      "1 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Ubuntu Pre-installed",
+      "SSH Access",
+      "99.9% Uptime",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/ubuntu",
+    "tab": "default",
+    "name": "Business Ubuntu VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage",
+      "2 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Ubuntu Pre-installed",
+      "SSH Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/apps/ubuntu",
+    "tab": "default",
+    "name": "Professional Ubuntu VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage",
+      "4 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Ubuntu Pre-installed",
+      "SSH Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/apps/ubuntu",
+    "tab": "default",
+    "name": "Enterprise Ubuntu VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage",
+      "8 TB Bandwidth"
+    ],
+    "features": [
+      "Full Root Access",
+      "Ubuntu Pre-installed",
+      "SSH Access",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/colocation/1u-usa",
+    "tab": "default",
+    "name": "1U Colocation",
+    "location": "Dallas TX",
+    "specs": [
+      "1A @ 208V",
+      "5TB @ 1Gbps",
+      "20Gbps DDoS Protection",
+      "/29 (5 Usable IPv4s Included)",
+      "N+1 Redundancy",
+      "Shared Network"
+    ],
+    "features": [
+      "1U Rack Space",
+      "1A @ 208V Power",
+      "5TB Bandwidth @ 1Gbps",
+      "20Gbps DDoS Protection",
+      "/29 (5 Usable IPv4s)",
+      "N+1 Redundancy",
+      "Shared Network",
+      "Free Setup",
+      "24/7 Remote Hands"
+    ],
+    "currency": "$",
+    "price": "50.00",
+    "period": "per month • FREE setup",
+    "popular": true
+  },
+  {
+    "path": "/colocation/1u-usa",
+    "tab": "default",
+    "name": "1U Colocation",
+    "location": "Ashburn VA",
+    "specs": [
+      "1A @ 208V",
+      "5TB @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/29 (5 Usable IPv4s Included)",
+      "N+1 Redundancy",
+      "Shared Network"
+    ],
+    "features": [
+      "1U Rack Space",
+      "1A @ 208V Power",
+      "5TB Bandwidth @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/29 (5 Usable IPv4s)",
+      "N+1 Redundancy",
+      "Shared Network",
+      "Free Setup",
+      "24/7 Remote Hands"
+    ],
+    "currency": "$",
+    "price": "84.00",
+    "period": "per month • FREE setup",
+    "popular": false
+  },
+  {
+    "path": "/colocation/1u-usa",
+    "tab": "default",
+    "name": "1U Colocation",
+    "location": "Bend OR",
+    "specs": [
+      "1A @ 208V",
+      "5TB @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/29 (5 Usable IPv4s Included)",
+      "2N Redundancy",
+      "Shared Network"
+    ],
+    "features": [
+      "1U Rack Space",
+      "1A @ 208V Power",
+      "5TB Bandwidth @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/29 (5 Usable IPv4s)",
+      "2N Redundancy",
+      "Shared Network",
+      "Free Setup",
+      "24/7 Remote Hands"
+    ],
+    "currency": "$",
+    "price": "55.00",
+    "period": "per month • FREE setup",
+    "popular": false
+  },
+  {
+    "path": "/colocation/1u-usa",
+    "tab": "default",
+    "name": "1U Colocation",
+    "location": "Binghamton NY",
+    "specs": [
+      "1A @ 208V",
+      "5TB @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/29 (5 Usable IPv4s Included)",
+      "N+1 Redundancy",
+      "Shared Network"
+    ],
+    "features": [
+      "1U Rack Space",
+      "1A @ 208V Power",
+      "5TB Bandwidth @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/29 (5 Usable IPv4s)",
+      "N+1 Redundancy",
+      "Shared Network",
+      "Free Setup",
+      "24/7 Remote Hands"
+    ],
+    "currency": "$",
+    "price": "64.00",
+    "period": "per month • FREE setup",
+    "popular": false
+  },
+  {
+    "path": "/colocation/1u-usa",
+    "tab": "default",
+    "name": "1U Colocation",
+    "location": "Charlotte NC",
+    "specs": [
+      "1A @ 208V",
+      "5TB @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/29 (5 Usable IPv4s Included)",
+      "N+1 Redundancy",
+      "Shared Network"
+    ],
+    "features": [
+      "1U Rack Space",
+      "1A @ 208V Power",
+      "5TB Bandwidth @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/29 (5 Usable IPv4s)",
+      "N+1 Redundancy",
+      "Shared Network",
+      "Free Setup",
+      "24/7 Remote Hands"
+    ],
+    "currency": "$",
+    "price": "57.00",
+    "period": "per month • FREE setup",
+    "popular": false
+  },
+  {
+    "path": "/colocation/1u-usa",
+    "tab": "default",
+    "name": "1U Colocation",
+    "location": "New York NY",
+    "specs": [
+      "1A @ 208V",
+      "5TB @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/29 (5 Usable IPv4s Included)",
+      "N+1 Redundancy",
+      "Shared Network"
+    ],
+    "features": [
+      "1U Rack Space",
+      "1A @ 208V Power",
+      "5TB Bandwidth @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/29 (5 Usable IPv4s)",
+      "N+1 Redundancy",
+      "Shared Network",
+      "Free Setup",
+      "24/7 Remote Hands"
+    ],
+    "currency": "$",
+    "price": "85.25",
+    "period": "per month • FREE setup",
+    "popular": false
+  },
+  {
+    "path": "/colocation/2u-usa",
+    "tab": "default",
+    "name": "2U Colocation",
+    "location": "Dallas TX",
+    "specs": [
+      "2A @ 208V",
+      "10TB @ 1Gbps",
+      "20Gbps DDoS Protection",
+      "/29 (5 Usable IPv4s Included)",
+      "N+1 Redundancy",
+      "Shared Network"
+    ],
+    "features": [
+      "2U Rack Space",
+      "2A @ 208V Power",
+      "10TB Bandwidth @ 1Gbps",
+      "20Gbps DDoS Protection",
+      "/29 (5 Usable IPv4s)",
+      "N+1 Redundancy",
+      "Shared Network",
+      "Free Setup",
+      "24/7 Remote Hands"
+    ],
+    "currency": "$",
+    "price": "90.00",
+    "period": "per month • FREE setup",
+    "popular": true
+  },
+  {
+    "path": "/colocation/2u-usa",
+    "tab": "default",
+    "name": "2U Colocation",
+    "location": "Ashburn VA",
+    "specs": [
+      "2A @ 208V",
+      "10TB @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/29 (5 Usable IPv4s Included)",
+      "N+1 Redundancy",
+      "Shared Network"
+    ],
+    "features": [
+      "2U Rack Space",
+      "2A @ 208V Power",
+      "10TB Bandwidth @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/29 (5 Usable IPv4s)",
+      "N+1 Redundancy",
+      "Shared Network",
+      "Free Setup",
+      "24/7 Remote Hands"
+    ],
+    "currency": "$",
+    "price": "144.00",
+    "period": "per month • FREE setup",
+    "popular": false
+  },
+  {
+    "path": "/colocation/2u-usa",
+    "tab": "default",
+    "name": "2U Colocation",
+    "location": "Bend OR",
+    "specs": [
+      "2A @ 208V",
+      "10TB @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/29 (5 Usable IPv4s Included)",
+      "2N Redundancy",
+      "Shared Network"
+    ],
+    "features": [
+      "2U Rack Space",
+      "2A @ 208V Power",
+      "10TB Bandwidth @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/29 (5 Usable IPv4s)",
+      "2N Redundancy",
+      "Shared Network",
+      "Free Setup",
+      "24/7 Remote Hands"
+    ],
+    "currency": "$",
+    "price": "99.00",
+    "period": "per month • FREE setup",
+    "popular": false
+  },
+  {
+    "path": "/colocation/2u-usa",
+    "tab": "default",
+    "name": "2U Colocation",
+    "location": "Binghamton NY",
+    "specs": [
+      "2A @ 208V",
+      "10TB @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/29 (5 Usable IPv4s Included)",
+      "N+1 Redundancy",
+      "Shared Network"
+    ],
+    "features": [
+      "2U Rack Space",
+      "2A @ 208V Power",
+      "10TB Bandwidth @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/29 (5 Usable IPv4s)",
+      "N+1 Redundancy",
+      "Shared Network",
+      "Free Setup",
+      "24/7 Remote Hands"
+    ],
+    "currency": "$",
+    "price": "114.00",
+    "period": "per month • FREE setup",
+    "popular": false
+  },
+  {
+    "path": "/colocation/2u-usa",
+    "tab": "default",
+    "name": "2U Colocation",
+    "location": "Charlotte NC",
+    "specs": [
+      "2A @ 208V",
+      "10TB @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/29 (5 Usable IPv4s Included)",
+      "N+1 Redundancy",
+      "Shared Network"
+    ],
+    "features": [
+      "2U Rack Space",
+      "2A @ 208V Power",
+      "10TB Bandwidth @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/29 (5 Usable IPv4s)",
+      "N+1 Redundancy",
+      "Shared Network",
+      "Free Setup",
+      "24/7 Remote Hands"
+    ],
+    "currency": "$",
+    "price": "102.00",
+    "period": "per month • FREE setup",
+    "popular": false
+  },
+  {
+    "path": "/colocation/2u-usa",
+    "tab": "default",
+    "name": "2U Colocation",
+    "location": "New York NY",
+    "specs": [
+      "2A @ 208V",
+      "10TB @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/29 (5 Usable IPv4s Included)",
+      "N+1 Redundancy",
+      "Shared Network"
+    ],
+    "features": [
+      "2U Rack Space",
+      "2A @ 208V Power",
+      "10TB Bandwidth @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/29 (5 Usable IPv4s)",
+      "N+1 Redundancy",
+      "Shared Network",
+      "Free Setup",
+      "24/7 Remote Hands"
+    ],
+    "currency": "$",
+    "price": "149.50",
+    "period": "per month • FREE setup",
+    "popular": false
+  },
+  {
+    "path": "/colocation/full-rack-usa",
+    "tab": "default",
+    "name": "42U Full Rack Colocation",
+    "location": "Ashburn VA",
+    "specs": [
+      "20A @ 208V",
+      "100TB @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/26 (61 Usable IPv4s Included)",
+      "N+1 Redundancy",
+      "Shared Network"
+    ],
+    "features": [
+      "42U Full Rack Space",
+      "20A @ 208V Power",
+      "100TB Bandwidth @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/26 (61 Usable IPv4s)",
+      "N+1 Redundancy",
+      "Shared Network",
+      "Free Setup",
+      "24/7 Remote Hands"
+    ],
+    "currency": "",
+    "price": "Contact Us",
+    "period": "Custom pricing • FREE setup",
+    "popular": false
+  },
+  {
+    "path": "/colocation/full-rack-usa",
+    "tab": "default",
+    "name": "42U Full Rack Colocation",
+    "location": "Bend OR",
+    "specs": [
+      "30A @ 208V",
+      "100TB @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/26 (61 Usable IPv4s Included)",
+      "2N Redundancy",
+      "Shared Network"
+    ],
+    "features": [
+      "42U Full Rack Space",
+      "30A @ 208V Power",
+      "100TB Bandwidth @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/26 (61 Usable IPv4s)",
+      "2N Redundancy",
+      "Shared Network",
+      "Free Setup",
+      "24/7 Remote Hands"
+    ],
+    "currency": "",
+    "price": "Contact Us",
+    "period": "Custom pricing • FREE setup",
+    "popular": true
+  },
+  {
+    "path": "/colocation/full-rack-usa",
+    "tab": "default",
+    "name": "42U Full Rack Colocation",
+    "location": "Binghamton NY",
+    "specs": [
+      "20A @ 208V",
+      "100TB @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/26 (61 Usable IPv4s Included)",
+      "N+1 Redundancy",
+      "Shared Network"
+    ],
+    "features": [
+      "42U Full Rack Space",
+      "20A @ 208V Power",
+      "100TB Bandwidth @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/26 (61 Usable IPv4s)",
+      "N+1 Redundancy",
+      "Shared Network",
+      "Free Setup",
+      "24/7 Remote Hands"
+    ],
+    "currency": "",
+    "price": "Contact Us",
+    "period": "Custom pricing • FREE setup",
+    "popular": false
+  },
+  {
+    "path": "/colocation/full-rack-usa",
+    "tab": "default",
+    "name": "42U Full Rack Colocation",
+    "location": "Charlotte NC",
+    "specs": [
+      "20A @ 208V",
+      "100TB @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/26 (61 Usable IPv4s Included)",
+      "N+1 Redundancy",
+      "Shared Network"
+    ],
+    "features": [
+      "42U Full Rack Space",
+      "20A @ 208V Power",
+      "100TB Bandwidth @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/26 (61 Usable IPv4s)",
+      "N+1 Redundancy",
+      "Shared Network",
+      "Free Setup",
+      "24/7 Remote Hands"
+    ],
+    "currency": "",
+    "price": "Contact Us",
+    "period": "Custom pricing • FREE setup",
+    "popular": false
+  },
+  {
+    "path": "/colocation/full-rack-usa",
+    "tab": "default",
+    "name": "42U Full Rack Colocation",
+    "location": "Dallas TX",
+    "specs": [
+      "20A @ 208V",
+      "100TB @ 1Gbps",
+      "20Gbps DDoS Protection",
+      "/26 (61 Usable IPv4s Included)",
+      "N+1 Redundancy",
+      "Shared Network"
+    ],
+    "features": [
+      "42U Full Rack Space",
+      "20A @ 208V Power",
+      "100TB Bandwidth @ 1Gbps",
+      "20Gbps DDoS Protection",
+      "/26 (61 Usable IPv4s)",
+      "N+1 Redundancy",
+      "Shared Network",
+      "Free Setup",
+      "24/7 Remote Hands"
+    ],
+    "currency": "",
+    "price": "Contact Us",
+    "period": "Custom pricing • FREE setup",
+    "popular": false
+  },
+  {
+    "path": "/colocation/full-rack-usa",
+    "tab": "default",
+    "name": "42U Full Rack Colocation",
+    "location": "New York NY",
+    "specs": [
+      "20A @ 208V",
+      "100TB @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/26 (61 Usable IPv4s Included)",
+      "N+1 Redundancy",
+      "Shared Network"
+    ],
+    "features": [
+      "42U Full Rack Space",
+      "20A @ 208V Power",
+      "100TB Bandwidth @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/26 (61 Usable IPv4s)",
+      "N+1 Redundancy",
+      "Shared Network",
+      "Free Setup",
+      "24/7 Remote Hands"
+    ],
+    "currency": "",
+    "price": "Contact Us",
+    "period": "Custom pricing • FREE setup",
+    "popular": false
+  },
+  {
+    "path": "/colocation/half-rack-usa",
+    "tab": "default",
+    "name": "21U Half Rack Colocation",
+    "location": "Ashburn VA",
+    "specs": [
+      "10A @ 208V",
+      "30TB @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/27 (29 Usable IPv4s Included)",
+      "N+1 Redundancy",
+      "Shared Network"
+    ],
+    "features": [
+      "21U Half Rack Space",
+      "10A @ 208V Power",
+      "30TB Bandwidth @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/27 (29 Usable IPv4s)",
+      "N+1 Redundancy",
+      "Shared Network",
+      "Free Setup",
+      "24/7 Remote Hands"
+    ],
+    "currency": "",
+    "price": "Contact Us",
+    "period": "Custom pricing • FREE setup",
+    "popular": false
+  },
+  {
+    "path": "/colocation/half-rack-usa",
+    "tab": "default",
+    "name": "21U Half Rack Colocation",
+    "location": "Bend OR",
+    "specs": [
+      "15A @ 208V",
+      "30TB @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/27 (29 Usable IPv4s Included)",
+      "2N Redundancy",
+      "Shared Network"
+    ],
+    "features": [
+      "21U Half Rack Space",
+      "15A @ 208V Power",
+      "30TB Bandwidth @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/27 (29 Usable IPv4s)",
+      "2N Redundancy",
+      "Shared Network",
+      "Free Setup",
+      "24/7 Remote Hands"
+    ],
+    "currency": "$",
+    "price": "575.00",
+    "period": "per month • FREE setup",
+    "popular": true
+  },
+  {
+    "path": "/colocation/half-rack-usa",
+    "tab": "default",
+    "name": "21U Half Rack Colocation",
+    "location": "Binghamton NY",
+    "specs": [
+      "10A @ 208V",
+      "30TB @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/27 (29 Usable IPv4s Included)",
+      "N+1 Redundancy",
+      "Shared Network"
+    ],
+    "features": [
+      "21U Half Rack Space",
+      "10A @ 208V Power",
+      "30TB Bandwidth @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/27 (29 Usable IPv4s)",
+      "N+1 Redundancy",
+      "Shared Network",
+      "Free Setup",
+      "24/7 Remote Hands"
+    ],
+    "currency": "",
+    "price": "Contact Us",
+    "period": "Custom pricing • FREE setup",
+    "popular": false
+  },
+  {
+    "path": "/colocation/half-rack-usa",
+    "tab": "default",
+    "name": "21U Half Rack Colocation",
+    "location": "Charlotte NC",
+    "specs": [
+      "10A @ 208V",
+      "30TB @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/27 (29 Usable IPv4s Included)",
+      "N+1 Redundancy",
+      "Shared Network"
+    ],
+    "features": [
+      "21U Half Rack Space",
+      "10A @ 208V Power",
+      "30TB Bandwidth @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/27 (29 Usable IPv4s)",
+      "N+1 Redundancy",
+      "Shared Network",
+      "Free Setup",
+      "24/7 Remote Hands"
+    ],
+    "currency": "$",
+    "price": "647.00",
+    "period": "per month • FREE setup",
+    "popular": false
+  },
+  {
+    "path": "/colocation/half-rack-usa",
+    "tab": "default",
+    "name": "21U Half Rack Colocation",
+    "location": "Dallas TX",
+    "specs": [
+      "10A @ 208V",
+      "30TB @ 1Gbps",
+      "20Gbps DDoS Protection",
+      "/27 (29 Usable IPv4s Included)",
+      "N+1 Redundancy",
+      "Shared Network"
+    ],
+    "features": [
+      "21U Half Rack Space",
+      "10A @ 208V Power",
+      "30TB Bandwidth @ 1Gbps",
+      "20Gbps DDoS Protection",
+      "/27 (29 Usable IPv4s)",
+      "N+1 Redundancy",
+      "Shared Network",
+      "Free Setup",
+      "24/7 Remote Hands"
+    ],
+    "currency": "$",
+    "price": "429.00",
+    "period": "per month • FREE setup",
+    "popular": false
+  },
+  {
+    "path": "/colocation/half-rack-usa",
+    "tab": "default",
+    "name": "21U Half Rack Colocation",
+    "location": "New York NY",
+    "specs": [
+      "10A @ 208V",
+      "30TB @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/27 (29 Usable IPv4s Included)",
+      "N+1 Redundancy",
+      "Shared Network"
+    ],
+    "features": [
+      "21U Half Rack Space",
+      "10A @ 208V Power",
+      "30TB Bandwidth @ 1Gbps",
+      "2Gbps DDoS Protection",
+      "/27 (29 Usable IPv4s)",
+      "N+1 Redundancy",
+      "Shared Network",
+      "Free Setup",
+      "24/7 Remote Hands"
+    ],
+    "currency": "",
+    "price": "Contact Us",
+    "period": "Custom pricing • FREE setup",
+    "popular": false
+  },
+  {
+    "path": "/email/business",
+    "tab": "default",
+    "name": "Starter Business Email",
+    "location": "",
+    "specs": [
+      "5 Mailboxes",
+      "10 GB / Mailbox",
+      "500 Emails/Day",
+      "25 MB Attachments"
+    ],
+    "features": [
+      "Custom Domain Email",
+      "Spam & Virus Protection",
+      "Webmail + IMAP/SMTP",
+      "Free SSL Certificate",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,666",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/email/business",
+    "tab": "default",
+    "name": "Business Email Pro",
+    "location": "",
+    "specs": [
+      "15 Mailboxes",
+      "25 GB / Mailbox",
+      "2,000 Emails/Day",
+      "50 MB Attachments"
+    ],
+    "features": [
+      "Custom Domain Email",
+      "Spam & Virus Protection",
+      "Webmail + IMAP/SMTP",
+      "Free SSL Certificate",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,900",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/email/business",
+    "tab": "default",
+    "name": "Professional Business Email",
+    "location": "",
+    "specs": [
+      "30 Mailboxes",
+      "50 GB / Mailbox",
+      "5,000 Emails/Day",
+      "50 MB Attachments"
+    ],
+    "features": [
+      "Custom Domain Email",
+      "Spam & Virus Protection",
+      "Webmail + IMAP/SMTP",
+      "Free SSL Certificate",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/email/business",
+    "tab": "default",
+    "name": "Enterprise Business Email",
+    "location": "",
+    "specs": [
+      "Unlimited Mailboxes",
+      "100 GB / Mailbox",
+      "Unlimited Emails",
+      "100 MB Attachments"
+    ],
+    "features": [
+      "Custom Domain Email",
+      "Spam & Virus Protection",
+      "Webmail + IMAP/SMTP",
+      "Free SSL Certificate",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "7,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/email/google-workspace",
+    "tab": "default",
+    "name": "Google Workspace Starter",
+    "location": "",
+    "specs": [
+      "Up to 10 Users",
+      "30 GB / User",
+      "100 Participants"
+    ],
+    "features": [
+      "Professional Email (@yourdomain)",
+      "Google Meet Video Calls",
+      "Google Drive & Docs",
+      "Shared Calendars",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "700",
+    "period": "Per User / Month",
+    "popular": false
+  },
+  {
+    "path": "/email/google-workspace",
+    "tab": "default",
+    "name": "Google Workspace Business",
+    "location": "",
+    "specs": [
+      "Up to 50 Users",
+      "2 TB / User",
+      "150 Participants + Recording"
+    ],
+    "features": [
+      "Professional Email (@yourdomain)",
+      "Google Meet + Recording",
+      "Google Drive & Docs",
+      "Shared Calendars",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,400",
+    "period": "Per User / Month",
+    "popular": false
+  },
+  {
+    "path": "/email/google-workspace",
+    "tab": "default",
+    "name": "Google Workspace Enterprise",
+    "location": "",
+    "specs": [
+      "Unlimited Users",
+      "5 TB / User",
+      "500 Participants + Recording"
+    ],
+    "features": [
+      "Professional Email (@yourdomain)",
+      "Google Meet + Recording + Live Stream",
+      "Google Drive & Docs",
+      "Shared Calendars",
+      "Advanced Security (Vault, DLP)",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,200",
+    "period": "Per User / Month",
+    "popular": true
+  },
+  {
+    "path": "/email/google-workspace",
+    "tab": "default",
+    "name": "Google Workspace + Gemini",
+    "location": "",
+    "specs": [
+      "Unlimited Users",
+      "5 TB / User",
+      "500 Participants + AI Notes"
+    ],
+    "features": [
+      "Everything in Enterprise",
+      "Gemini AI in Gmail, Docs, Meet",
+      "AI Note-Taking & Summaries",
+      "AI Image Generation",
+      "Enhanced Security",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "3,200",
+    "period": "Per User / Month",
+    "popular": false
+  },
+  {
+    "path": "/email/microsoft-365",
+    "tab": "default",
+    "name": "Microsoft 365 Business Basic",
+    "location": "",
+    "specs": [
+      "Up to 300 Users",
+      "1 TB OneDrive / User",
+      "100 Participants"
+    ],
+    "features": [
+      "Business Email (Outlook)",
+      "Microsoft Teams",
+      "OneDrive 1 TB / User",
+      "Web & Mobile Office Apps",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "700",
+    "period": "Per User / Month",
+    "popular": false
+  },
+  {
+    "path": "/email/microsoft-365",
+    "tab": "default",
+    "name": "Microsoft 365 Business Standard",
+    "location": "",
+    "specs": [
+      "Up to 300 Users",
+      "1 TB OneDrive / User",
+      "300 Participants + Recording"
+    ],
+    "features": [
+      "Business Email (Outlook)",
+      "Microsoft Teams + Recording",
+      "OneDrive 1 TB / User",
+      "Desktop Office Apps (Word, Excel, PPT)",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,300",
+    "period": "Per User / Month",
+    "popular": false
+  },
+  {
+    "path": "/email/microsoft-365",
+    "tab": "default",
+    "name": "Microsoft 365 Business Premium",
+    "location": "",
+    "specs": [
+      "Up to 300 Users",
+      "1 TB OneDrive / User",
+      "300 Participants + Recording"
+    ],
+    "features": [
+      "Business Email (Outlook)",
+      "Microsoft Teams + Recording",
+      "Desktop Office Apps",
+      "Advanced Security (Defender, Intune)",
+      "Conditional Access & DLP",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,100",
+    "period": "Per User / Month",
+    "popular": true
+  },
+  {
+    "path": "/email/microsoft-365",
+    "tab": "default",
+    "name": "Microsoft 365 E3 Enterprise",
+    "location": "",
+    "specs": [
+      "Unlimited Users",
+      "Unlimited OneDrive / User",
+      "500 Participants + Live Events"
+    ],
+    "features": [
+      "Business Email (Outlook)",
+      "Microsoft Teams Live Events",
+      "Unlimited OneDrive Storage",
+      "Full Desktop Office Suite",
+      "Enterprise Security & Compliance",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "3,200",
+    "period": "Per User / Month",
+    "popular": false
+  },
+  {
+    "path": "/hosting/cloud-panel",
+    "tab": "default",
+    "name": "Starter CloudPanel",
+    "location": "",
+    "specs": [
+      "3 Websites",
+      "30 GB NVMe",
+      "1 TB Bandwidth",
+      "Node.js, PHP, Static"
+    ],
+    "features": [
+      "CloudPanel Pre-installed",
+      "Free SSL (Auto Let's Encrypt)",
+      "Nginx + PHP-FPM + MySQL",
+      "Daily Backups",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "900",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/hosting/cloud-panel",
+    "tab": "default",
+    "name": "Business CloudPanel",
+    "location": "",
+    "specs": [
+      "10 Websites",
+      "80 GB NVMe",
+      "3 TB Bandwidth",
+      "Node.js, PHP, Static"
+    ],
+    "features": [
+      "CloudPanel Pre-installed",
+      "Free SSL (Auto Let's Encrypt)",
+      "Nginx + PHP-FPM + MySQL",
+      "Daily Backups",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/hosting/cloud-panel",
+    "tab": "default",
+    "name": "Professional CloudPanel",
+    "location": "",
+    "specs": [
+      "Unlimited Websites",
+      "160 GB NVMe",
+      "6 TB Bandwidth",
+      "Node.js, PHP, Python, Static"
+    ],
+    "features": [
+      "CloudPanel Pre-installed",
+      "Free SSL (Auto Let's Encrypt)",
+      "Nginx + PHP-FPM + MySQL",
+      "Daily Backups",
+      "Redis + Node.js Ready",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/hosting/cloud-panel",
+    "tab": "default",
+    "name": "Enterprise CloudPanel",
+    "location": "",
+    "specs": [
+      "Unlimited Websites",
+      "320 GB NVMe",
+      "Unmetered Bandwidth",
+      "Node.js, PHP, Python, Go"
+    ],
+    "features": [
+      "CloudPanel Pre-installed",
+      "Free SSL (Auto Let's Encrypt)",
+      "Nginx + PHP-FPM + MySQL",
+      "Daily Backups",
+      "Redis + Node.js + Docker",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "5,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/hosting/cpanel",
+    "tab": "default",
+    "name": "Starter cPanel Hosting",
+    "location": "",
+    "specs": [
+      "1 Website",
+      "20 GB NVMe",
+      "500 GB Bandwidth",
+      "10 Email Accounts"
+    ],
+    "features": [
+      "Free SSL Certificate",
+      "Softaculous 1-Click Installer",
+      "Daily Backups",
+      "99.9% Uptime",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/hosting/cpanel",
+    "tab": "default",
+    "name": "Business cPanel Hosting",
+    "location": "",
+    "specs": [
+      "5 Websites",
+      "50 GB NVMe",
+      "2 TB Bandwidth",
+      "Unlimited Emails"
+    ],
+    "features": [
+      "Free SSL Certificate",
+      "Softaculous 1-Click Installer",
+      "Daily Backups",
+      "99.9% Uptime",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/hosting/cpanel",
+    "tab": "default",
+    "name": "Professional cPanel Hosting",
+    "location": "",
+    "specs": [
+      "Unlimited Websites",
+      "100 GB NVMe",
+      "5 TB Bandwidth",
+      "Unlimited Emails"
+    ],
+    "features": [
+      "Free SSL Certificate",
+      "Softaculous 1-Click Installer",
+      "Daily Backups",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "2,000",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/hosting/cpanel",
+    "tab": "default",
+    "name": "Enterprise cPanel Hosting",
+    "location": "",
+    "specs": [
+      "Unlimited Websites",
+      "200 GB NVMe",
+      "Unmetered Bandwidth",
+      "Unlimited Emails"
+    ],
+    "features": [
+      "Free SSL Certificate",
+      "Softaculous 1-Click Installer",
+      "Daily Backups",
+      "99.9% Uptime",
+      "Free Migration",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "3,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/australia",
+    "tab": "default",
+    "name": "Starter VPS",
+    "location": "",
+    "specs": [
+      "📊 4 GB RAM",
+      "⚡ 2 vCPU Cores",
+      "💾 40 GB NVMe Storage",
+      "📶 2 TB Bandwidth",
+      "🔗 1 Gbps Uplink",
+      "🌐 1x IPv4",
+      "🌐 /64 IPv6"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "24/7 Support",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "3,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/australia",
+    "tab": "default",
+    "name": "Business VPS",
+    "location": "",
+    "specs": [
+      "📊 8 GB RAM",
+      "⚡ 4 vCPU Cores",
+      "💾 60 GB NVMe Storage",
+      "📶 4 TB Bandwidth",
+      "🔗 1 Gbps Uplink",
+      "🌐 2x IPv4",
+      "🌐 /64 IPv6"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "Priority Support",
+      "DDoS Protection"
+    ],
+    "currency": "PKR",
+    "price": "5,600",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/australia",
+    "tab": "default",
+    "name": "Professional VPS",
+    "location": "",
+    "specs": [
+      "📊 16 GB RAM",
+      "⚡ 6 vCPU Cores",
+      "💾 120 GB NVMe Storage",
+      "📶 8 TB Bandwidth",
+      "🔗 1 Gbps Uplink",
+      "🌐 4x IPv4",
+      "🌐 /64 IPv6"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "Premium Support",
+      "Advanced DDoS Protection"
+    ],
+    "currency": "PKR",
+    "price": "8,200",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/rdp/australia",
+    "tab": "default",
+    "name": "Enterprise VPS",
+    "location": "",
+    "specs": [
+      "📊 16 GB RAM",
+      "⚡ 6 vCPU Cores",
+      "💾 120 GB NVMe Storage",
+      "📶 8 TB Bandwidth",
+      "🔗 1 Gbps Uplink",
+      "🌐 4x IPv4",
+      "🌐 /64 IPv6"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "Premium Support",
+      "Advanced DDoS Protection"
+    ],
+    "currency": "PKR",
+    "price": "8,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/canada",
+    "tab": "default",
+    "name": "Starter VPS",
+    "location": "",
+    "specs": [
+      "📊 2 GB RAM",
+      "⚡ 2 vCPU Cores",
+      "💾 20 GB NVMe Storage",
+      "📶 1 TB Bandwidth",
+      "🔗 1 Gbps Uplink",
+      "🌐 1x IPv4",
+      "🌐 /64 IPv6"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/canada",
+    "tab": "default",
+    "name": "Business VPS",
+    "location": "",
+    "specs": [
+      "📊 4 GB RAM",
+      "⚡ 3 vCPU Cores",
+      "💾 35 GB NVMe Storage",
+      "📶 2 TB Bandwidth",
+      "🔗 1 Gbps Uplink",
+      "🌐 1x IPv4",
+      "🌐 /64 IPv6"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "24/7 Support",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "3,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/canada",
+    "tab": "default",
+    "name": "Professional VPS",
+    "location": "",
+    "specs": [
+      "📊 8 GB RAM",
+      "⚡ 4 vCPU Cores",
+      "💾 55 GB NVMe Storage",
+      "📶 4 TB Bandwidth",
+      "🔗 1 Gbps Uplink",
+      "🌐 2x IPv4",
+      "🌐 /64 IPv6"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "Priority Support",
+      "DDoS Protection"
+    ],
+    "currency": "PKR",
+    "price": "5,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/rdp/canada",
+    "tab": "default",
+    "name": "Enterprise VPS",
+    "location": "",
+    "specs": [
+      "📊 16 GB RAM",
+      "⚡ 8 vCPU Cores",
+      "💾 110 GB NVMe Storage",
+      "📶 8 TB Bandwidth",
+      "🔗 1 Gbps Uplink",
+      "🌐 4x IPv4",
+      "🌐 /64 IPv6"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "Premium Support",
+      "Advanced DDoS Protection"
+    ],
+    "currency": "PKR",
+    "price": "8,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/dubai",
+    "tab": "default",
+    "name": "Starter VPS",
+    "location": "",
+    "specs": [
+      "📊 2 GB RAM",
+      "⚡ 1 vCPU Cores",
+      "💾 25 GB NVMe Storage",
+      "📶 1 TB Bandwidth",
+      "🔗 1 Gbps Uplink",
+      "🌐 1x IPv4",
+      "🌐 /64 IPv6"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,900",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/dubai",
+    "tab": "default",
+    "name": "Business VPS",
+    "location": "",
+    "specs": [
+      "📊 4 GB RAM",
+      "⚡ 2 vCPU Cores",
+      "💾 50 GB NVMe Storage",
+      "📶 2 TB Bandwidth",
+      "🔗 1 Gbps Uplink",
+      "🌐 1x IPv4",
+      "🌐 /64 IPv6"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "24/7 Support",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "3,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/dubai",
+    "tab": "default",
+    "name": "Professional VPS",
+    "location": "",
+    "specs": [
+      "📊 8 GB RAM",
+      "⚡ 4 vCPU Cores",
+      "💾 100 GB NVMe Storage",
+      "📶 4 TB Bandwidth",
+      "🔗 1 Gbps Uplink",
+      "🌐 2x IPv4",
+      "🌐 /64 IPv6"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "Priority Support",
+      "DDoS Protection"
+    ],
+    "currency": "PKR",
+    "price": "4,800",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/rdp/dubai",
+    "tab": "default",
+    "name": "Enterprise VPS",
+    "location": "",
+    "specs": [
+      "📊 16 GB RAM",
+      "⚡ 8 vCPU Cores",
+      "💾 200 GB NVMe Storage",
+      "📶 8 TB Bandwidth",
+      "🔗 1 Gbps Uplink",
+      "🌐 4x IPv4",
+      "🌐 /64 IPv6"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "Premium Support",
+      "Advanced DDoS Protection"
+    ],
+    "currency": "PKR",
+    "price": "8,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/germany",
+    "tab": "default",
+    "name": "Starter VPS",
+    "location": "",
+    "specs": [
+      "📊 2 GB RAM",
+      "⚡ 1 vCPU Cores",
+      "💾 25 GB NVMe Storage",
+      "📶 1 TB Bandwidth",
+      "🔗 1 Gbps Uplink",
+      "🌐 1x IPv4",
+      "🌐 /64 IPv6"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/germany",
+    "tab": "default",
+    "name": "Business VPS",
+    "location": "",
+    "specs": [
+      "📊 4 GB RAM",
+      "⚡ 2 vCPU Cores",
+      "💾 50 GB NVMe Storage",
+      "📶 2 TB Bandwidth",
+      "🔗 1 Gbps Uplink",
+      "🌐 1x IPv4",
+      "🌐 /64 IPv6"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "24/7 Support",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "3,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/germany",
+    "tab": "default",
+    "name": "Professional VPS",
+    "location": "",
+    "specs": [
+      "📊 8 GB RAM",
+      "⚡ 4 vCPU Cores",
+      "💾 100 GB NVMe Storage",
+      "📶 4 TB Bandwidth",
+      "🔗 1 Gbps Uplink",
+      "🌐 2x IPv4",
+      "🌐 /64 IPv6"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "Priority Support",
+      "DDoS Protection"
+    ],
+    "currency": "PKR",
+    "price": "5,200",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/rdp/germany",
+    "tab": "default",
+    "name": "Enterprise VPS",
+    "location": "",
+    "specs": [
+      "📊 16 GB RAM",
+      "⚡ 8 vCPU Cores",
+      "💾 200 GB NVMe Storage",
+      "📶 8 TB Bandwidth",
+      "🔗 1 Gbps Uplink",
+      "🌐 4x IPv4",
+      "🌐 /64 IPv6"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "Premium Support",
+      "Advanced DDoS Protection"
+    ],
+    "currency": "PKR",
+    "price": "9,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/pakistan",
+    "tab": "default",
+    "name": "Starter VPS",
+    "location": "",
+    "specs": [
+      "📊 2 GB RAM",
+      "⚡ 2 vCPU Cores",
+      "💾 20 GB NVMe Storage",
+      "📶 1 TB Bandwidth",
+      "🔗 1 Gbps Uplink",
+      "🌐 1x IPv4",
+      "🌐 /64 IPv6"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,300",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/pakistan",
+    "tab": "default",
+    "name": "Business VPS",
+    "location": "",
+    "specs": [
+      "📊 4 GB RAM",
+      "⚡ 2 vCPU Cores",
+      "💾 30 GB NVMe Storage",
+      "📶 2 TB Bandwidth",
+      "🔗 1 Gbps Uplink",
+      "🌐 1x IPv4",
+      "🌐 /64 IPv6"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "24/7 Support",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "3,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/pakistan",
+    "tab": "default",
+    "name": "Professional VPS",
+    "location": "",
+    "specs": [
+      "📊 8 GB RAM",
+      "⚡ 4 vCPU Cores",
+      "💾 50 GB NVMe Storage",
+      "📶 4 TB Bandwidth",
+      "🔗 1 Gbps Uplink",
+      "🌐 2x IPv4",
+      "🌐 /64 IPv6"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "Priority Support",
+      "DDoS Protection"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/rdp/pakistan",
+    "tab": "default",
+    "name": "Enterprise VPS",
+    "location": "",
+    "specs": [
+      "📊 16 GB RAM",
+      "⚡ 8 vCPU Cores",
+      "💾 100 GB NVMe Storage",
+      "📶 8 TB Bandwidth",
+      "🔗 1 Gbps Uplink",
+      "🌐 4x IPv4",
+      "🌐 /64 IPv6"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "Premium Support",
+      "Advanced DDoS Protection"
+    ],
+    "currency": "PKR",
+    "price": "8,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/singapore",
+    "tab": "default",
+    "name": "Starter VPS",
+    "location": "",
+    "specs": [
+      "📊 2 GB RAM",
+      "⚡ 1 vCPU Cores",
+      "💾 25 GB NVMe Storage",
+      "📶 1 TB Bandwidth",
+      "🔗 1 Gbps Uplink",
+      "🌐 1x IPv4",
+      "🌐 /64 IPv6"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/singapore",
+    "tab": "default",
+    "name": "Business VPS",
+    "location": "",
+    "specs": [
+      "📊 4 GB RAM",
+      "⚡ 2 vCPU Cores",
+      "💾 50 GB NVMe Storage",
+      "📶 2 TB Bandwidth",
+      "🔗 1 Gbps Uplink",
+      "🌐 1x IPv4",
+      "🌐 /64 IPv6"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "24/7 Support",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "3,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/singapore",
+    "tab": "default",
+    "name": "Professional VPS",
+    "location": "",
+    "specs": [
+      "📊 8 GB RAM",
+      "⚡ 4 vCPU Cores",
+      "💾 100 GB NVMe Storage",
+      "📶 4 TB Bandwidth",
+      "🔗 1 Gbps Uplink",
+      "🌐 2x IPv4",
+      "🌐 /64 IPv6"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "Priority Support",
+      "DDoS Protection"
+    ],
+    "currency": "PKR",
+    "price": "5,600",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/rdp/singapore",
+    "tab": "default",
+    "name": "Enterprise VPS",
+    "location": "",
+    "specs": [
+      "📊 16 GB RAM",
+      "⚡ 8 vCPU Cores",
+      "💾 200 GB NVMe Storage",
+      "📶 8 TB Bandwidth",
+      "🔗 1 Gbps Uplink",
+      "🌐 4x IPv4",
+      "🌐 /64 IPv6"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "Premium Support",
+      "Advanced DDoS Protection"
+    ],
+    "currency": "PKR",
+    "price": "8,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/uk",
+    "tab": "default",
+    "name": "Starter RDP",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/uk",
+    "tab": "default",
+    "name": "Business RDP",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/uk",
+    "tab": "default",
+    "name": "Professional RDP",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,800",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/rdp/uk",
+    "tab": "default",
+    "name": "Enterprise RDP",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "8,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/usa",
+    "tab": "default",
+    "name": "Starter RDP",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/usa",
+    "tab": "default",
+    "name": "Business RDP",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/usa",
+    "tab": "default",
+    "name": "Professional RDP",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/rdp/usa",
+    "tab": "default",
+    "name": "Enterprise RDP",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "default",
+    "name": "Starter RDP",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "default",
+    "name": "Business RDP",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "default",
+    "name": "Professional RDP",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,800",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "default",
+    "name": "Enterprise RDP",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇵🇰\nPakistan",
+    "name": "Starter RDP",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇵🇰\nPakistan",
+    "name": "Business RDP",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇵🇰\nPakistan",
+    "name": "Professional RDP",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,800",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇵🇰\nPakistan",
+    "name": "Enterprise RDP",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇺🇸\nUSA",
+    "name": "Starter RDP",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇺🇸\nUSA",
+    "name": "Business RDP",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇺🇸\nUSA",
+    "name": "Professional RDP",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,800",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇺🇸\nUSA",
+    "name": "Enterprise RDP",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇬🇧\nUK",
+    "name": "Starter RDP",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇬🇧\nUK",
+    "name": "Business RDP",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇬🇧\nUK",
+    "name": "Professional RDP",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,800",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇬🇧\nUK",
+    "name": "Enterprise RDP",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇦🇺\nAustralia",
+    "name": "Starter RDP",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "1 vCPU Cores",
+      "25 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,300",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇦🇺\nAustralia",
+    "name": "Business RDP",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "40 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "4,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇦🇺\nAustralia",
+    "name": "Professional RDP",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "60 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "5,800",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇦🇺\nAustralia",
+    "name": "Enterprise RDP",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "6 vCPU Cores",
+      "120 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "8,400",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇨🇦\nCanada",
+    "name": "Starter RDP",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,100",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇨🇦\nCanada",
+    "name": "Business RDP",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "3 vCPU Cores",
+      "35 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇨🇦\nCanada",
+    "name": "Professional RDP",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "55 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "5,400",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇨🇦\nCanada",
+    "name": "Enterprise RDP",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "110 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "7,600",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇦🇪\nDubai",
+    "name": "Starter RDP",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "1 vCPU Cores",
+      "25 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇦🇪\nDubai",
+    "name": "Business RDP",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "50 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,400",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇦🇪\nDubai",
+    "name": "Professional RDP",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "100 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "5,000",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇦🇪\nDubai",
+    "name": "Enterprise RDP",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "200 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "9,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇩🇪\nGermany",
+    "name": "Starter RDP",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "1 vCPU Cores",
+      "25 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,100",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇩🇪\nGermany",
+    "name": "Business RDP",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "50 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇩🇪\nGermany",
+    "name": "Professional RDP",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "100 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "5,400",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇩🇪\nGermany",
+    "name": "Enterprise RDP",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "200 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "9,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇸🇬\nSingapore",
+    "name": "Starter RDP",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "1 vCPU Cores",
+      "25 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,300",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇸🇬\nSingapore",
+    "name": "Business RDP",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "50 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "4,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇸🇬\nSingapore",
+    "name": "Professional RDP",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "100 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "5,800",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/rdp/windows-10",
+    "tab": "🇸🇬\nSingapore",
+    "name": "Enterprise RDP",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "200 GB NVMe Storage",
+      "Unlimited Bandwidth"
+    ],
+    "features": [
+      "Full Admin Access",
+      "Windows 10 Pro",
+      "Dedicated IP",
+      "99.9% Uptime",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "8,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "default",
+    "name": "Starter RDP",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "default",
+    "name": "Business RDP",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "default",
+    "name": "Professional RDP",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "default",
+    "name": "Enterprise RDP",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "Pakistan RDP",
+    "name": "Starter RDP",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "Pakistan RDP",
+    "name": "Business RDP",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "Pakistan RDP",
+    "name": "Professional RDP",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "Pakistan RDP",
+    "name": "Enterprise RDP",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "USA RDP",
+    "name": "Starter RDP",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "USA RDP",
+    "name": "Business RDP",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "USA RDP",
+    "name": "Professional RDP",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "USA RDP",
+    "name": "Enterprise RDP",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "UK RDP",
+    "name": "Starter RDP",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "UK RDP",
+    "name": "Business RDP",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "UK RDP",
+    "name": "Professional RDP",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "UK RDP",
+    "name": "Enterprise RDP",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "Australia RDP",
+    "name": "Starter RDP",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "1 vCPU Cores",
+      "25 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "Australia RDP",
+    "name": "Business RDP",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "40 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "Australia RDP",
+    "name": "Professional RDP",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "60 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "5,600",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "Australia RDP",
+    "name": "Enterprise RDP",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "6 vCPU Cores",
+      "120 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "8,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "Canada RDP",
+    "name": "Starter RDP",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "Canada RDP",
+    "name": "Business RDP",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "3 vCPU Cores",
+      "35 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "Canada RDP",
+    "name": "Professional RDP",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "55 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "5,200",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "Canada RDP",
+    "name": "Enterprise RDP",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "110 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "7,400",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "Dubai RDP",
+    "name": "Starter RDP",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "1 vCPU Cores",
+      "25 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,900",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "Dubai RDP",
+    "name": "Business RDP",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "Dubai RDP",
+    "name": "Professional RDP",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,800",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "Dubai RDP",
+    "name": "Enterprise RDP",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "200 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "8,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "Germany RDP",
+    "name": "Starter RDP",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "1 vCPU Cores",
+      "25 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "Germany RDP",
+    "name": "Business RDP",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "Germany RDP",
+    "name": "Professional RDP",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "5,200",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "Germany RDP",
+    "name": "Enterprise RDP",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "200 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "9,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "Singapore RDP",
+    "name": "Starter RDP",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "1 vCPU Cores",
+      "25 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "Singapore RDP",
+    "name": "Business RDP",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "Singapore RDP",
+    "name": "Professional RDP",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "5,600",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/rdp/windows-server",
+    "tab": "Singapore RDP",
+    "name": "Enterprise RDP",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "200 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "Windows Server 2022",
+      "99.9% Uptime Guarantee",
+      "Dedicated IPv4 Address",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "8,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/ssl",
+    "tab": "default",
+    "name": "Let's Encrypt SSL",
+    "location": "",
+    "specs": [
+      "Domain Validated (DV)",
+      "1 Domain",
+      "Issuance: Instant (automatic)",
+      "Warranty: Not included"
+    ],
+    "features": [
+      "Auto-renewal every 90 days",
+      "256-bit encryption",
+      "Browser trusted",
+      "Free forever"
+    ],
+    "currency": "PKR",
+    "price": "0",
+    "period": "Free Forever",
+    "popular": false
+  },
+  {
+    "path": "/ssl",
+    "tab": "default",
+    "name": "RapidSSL DV",
+    "location": "",
+    "specs": [
+      "Domain Validated (DV)",
+      "1 Domain",
+      "Issuance: 5-10 minutes",
+      "Warranty: PKR 150,000"
+    ],
+    "features": [
+      "Auto-renewal available",
+      "256-bit encryption",
+      "Browser trusted",
+      "Site seal included",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,500",
+    "period": "Per Year",
+    "popular": false
+  },
+  {
+    "path": "/ssl",
+    "tab": "default",
+    "name": "Comodo PositiveSSL Wildcard",
+    "location": "",
+    "specs": [
+      "Wildcard DV",
+      "1 Domain + Unlimited Subdomains",
+      "Issuance: 10-15 minutes",
+      "Warranty: PKR 300,000"
+    ],
+    "features": [
+      "Unlimited subdomains (*.yourdomain.com)",
+      "256-bit encryption",
+      "Browser trusted",
+      "Site seal included",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Per Year",
+    "popular": true
+  },
+  {
+    "path": "/ssl",
+    "tab": "default",
+    "name": "DigiCert EV SSL",
+    "location": "",
+    "specs": [
+      "Extended Validation (EV)",
+      "1 Domain",
+      "Issuance: 1-3 business days",
+      "Warranty: PKR 5,000,000"
+    ],
+    "features": [
+      "Extended business verification",
+      "Green address bar (legacy)",
+      "Highest trust level",
+      "256-bit encryption",
+      "Dedicated support"
+    ],
+    "currency": "PKR",
+    "price": "12,000",
+    "period": "Per Year",
+    "popular": false
+  },
+  {
+    "path": "/vps/australia",
+    "tab": "default",
+    "name": "Starter VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "40 GB NVMe Storage",
+      "2 TB Bandwidth"
+    ],
+    "features": [
+      "1 Gbps Uplink",
+      "1x IPv4",
+      "/64 IPv6",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "24/7 Support",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "3,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/australia",
+    "tab": "default",
+    "name": "Business VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "60 GB NVMe Storage",
+      "4 TB Bandwidth"
+    ],
+    "features": [
+      "1 Gbps Uplink",
+      "2x IPv4",
+      "/64 IPv6",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "Priority Support",
+      "DDoS Protection"
+    ],
+    "currency": "PKR",
+    "price": "5,600",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/australia",
+    "tab": "default",
+    "name": "Professional VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "120 GB NVMe Storage",
+      "8 TB Bandwidth"
+    ],
+    "features": [
+      "1 Gbps Uplink",
+      "4x IPv4",
+      "/64 IPv6",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "Premium Support",
+      "Advanced DDoS Protection"
+    ],
+    "currency": "PKR",
+    "price": "8,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/australia",
+    "tab": "default",
+    "name": "Enterprise VPS",
+    "location": "",
+    "specs": [
+      "32 GB RAM",
+      "16 vCPU Cores",
+      "120 GB NVMe Storage",
+      "8 TB Bandwidth"
+    ],
+    "features": [
+      "1 Gbps Uplink",
+      "4x IPv4",
+      "/64 IPv6",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "Premium Support",
+      "Advanced DDoS Protection"
+    ],
+    "currency": "PKR",
+    "price": "8,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/canada",
+    "tab": "default",
+    "name": "Starter VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage",
+      "1 TB Bandwidth"
+    ],
+    "features": [
+      "1 Gbps Uplink",
+      "1x IPv4",
+      "/64 IPv6",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/canada",
+    "tab": "default",
+    "name": "Business VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "3 vCPU Cores",
+      "35 GB NVMe Storage",
+      "2 TB Bandwidth"
+    ],
+    "features": [
+      "1 Gbps Uplink",
+      "1x IPv4",
+      "/64 IPv6",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "24/7 Support",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "3,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/canada",
+    "tab": "default",
+    "name": "Professional VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "55 GB NVMe Storage",
+      "4 TB Bandwidth"
+    ],
+    "features": [
+      "1 Gbps Uplink",
+      "2x IPv4",
+      "/64 IPv6",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "Priority Support",
+      "DDoS Protection"
+    ],
+    "currency": "PKR",
+    "price": "5,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/canada",
+    "tab": "default",
+    "name": "Enterprise VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "110 GB NVMe Storage",
+      "8 TB Bandwidth"
+    ],
+    "features": [
+      "1 Gbps Uplink",
+      "4x IPv4",
+      "/64 IPv6",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "Premium Support",
+      "Advanced DDoS Protection"
+    ],
+    "currency": "PKR",
+    "price": "8,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "default",
+    "name": "Starter cPanel VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "default",
+    "name": "Business cPanel VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "default",
+    "name": "Professional cPanel VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "default",
+    "name": "Enterprise cPanel VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "Pakistan VPS",
+    "name": "Starter cPanel VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "Pakistan VPS",
+    "name": "Business cPanel VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "Pakistan VPS",
+    "name": "Professional cPanel VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "Pakistan VPS",
+    "name": "Enterprise cPanel VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "USA VPS",
+    "name": "Starter cPanel VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "USA VPS",
+    "name": "Business cPanel VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "USA VPS",
+    "name": "Professional cPanel VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "USA VPS",
+    "name": "Enterprise cPanel VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "UK VPS",
+    "name": "Starter cPanel VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "UK VPS",
+    "name": "Business cPanel VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "UK VPS",
+    "name": "Professional cPanel VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "UK VPS",
+    "name": "Enterprise cPanel VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "Australia VPS",
+    "name": "Starter cPanel VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "1 vCPU Cores",
+      "25 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "Australia VPS",
+    "name": "Business cPanel VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "40 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "Australia VPS",
+    "name": "Professional cPanel VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "60 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "5,600",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "Australia VPS",
+    "name": "Enterprise cPanel VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "6 vCPU Cores",
+      "120 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "8,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "Canada VPS",
+    "name": "Starter cPanel VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "Canada VPS",
+    "name": "Business cPanel VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "3 vCPU Cores",
+      "35 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "Canada VPS",
+    "name": "Professional cPanel VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "55 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "5,200",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "Canada VPS",
+    "name": "Enterprise cPanel VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "110 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "7,400",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "Dubai VPS",
+    "name": "Starter cPanel VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "1 vCPU Cores",
+      "25 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,900",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "Dubai VPS",
+    "name": "Business cPanel VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "Dubai VPS",
+    "name": "Professional cPanel VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,800",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "Dubai VPS",
+    "name": "Enterprise cPanel VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "200 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "8,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "Germany VPS",
+    "name": "Starter cPanel VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "1 vCPU Cores",
+      "25 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "Germany VPS",
+    "name": "Business cPanel VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "Germany VPS",
+    "name": "Professional cPanel VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "5,200",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "Germany VPS",
+    "name": "Enterprise cPanel VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "200 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "9,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "Singapore VPS",
+    "name": "Starter cPanel VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "1 vCPU Cores",
+      "25 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "Singapore VPS",
+    "name": "Business cPanel VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "Singapore VPS",
+    "name": "Professional cPanel VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "5,600",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/cpanel",
+    "tab": "Singapore VPS",
+    "name": "Enterprise cPanel VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "200 GB NVMe Storage"
+    ],
+    "features": [
+      "Full cPanel/WHM Access",
+      "99.9% Uptime",
+      "Free cPanel License",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "8,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/dubai",
+    "tab": "default",
+    "name": "Starter VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "50 GB NVMe Storage",
+      "2 TB Bandwidth"
+    ],
+    "features": [
+      "1 Gbps Uplink",
+      "1x IPv4",
+      "/64 IPv6",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "24/7 Support",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "5,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/dubai",
+    "tab": "default",
+    "name": "Business VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "50 GB NVMe Storage",
+      "2 TB Bandwidth"
+    ],
+    "features": [
+      "1 Gbps Uplink",
+      "1x IPv4",
+      "/64 IPv6",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "24/7 Support",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "3,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/dubai",
+    "tab": "default",
+    "name": "Professional VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "100 GB NVMe Storage",
+      "4 TB Bandwidth"
+    ],
+    "features": [
+      "1 Gbps Uplink",
+      "2x IPv4",
+      "/64 IPv6",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "Priority Support",
+      "DDoS Protection"
+    ],
+    "currency": "PKR",
+    "price": "4,800",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/dubai",
+    "tab": "default",
+    "name": "Enterprise VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "200 GB NVMe Storage",
+      "8 TB Bandwidth"
+    ],
+    "features": [
+      "1 Gbps Uplink",
+      "4x IPv4",
+      "/64 IPv6",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "Premium Support",
+      "Advanced DDoS Protection"
+    ],
+    "currency": "PKR",
+    "price": "8,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/germany",
+    "tab": "default",
+    "name": "Starter VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "1 vCPU Cores",
+      "25 GB NVMe Storage",
+      "1 TB Bandwidth"
+    ],
+    "features": [
+      "1 Gbps Uplink",
+      "1x IPv4",
+      "/64 IPv6",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/germany",
+    "tab": "default",
+    "name": "Business VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "50 GB NVMe Storage",
+      "2 TB Bandwidth"
+    ],
+    "features": [
+      "1 Gbps Uplink",
+      "1x IPv4",
+      "/64 IPv6",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "24/7 Support",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "3,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/germany",
+    "tab": "default",
+    "name": "Professional VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "100 GB NVMe Storage",
+      "4 TB Bandwidth"
+    ],
+    "features": [
+      "1 Gbps Uplink",
+      "2x IPv4",
+      "/64 IPv6",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "Priority Support",
+      "DDoS Protection"
+    ],
+    "currency": "PKR",
+    "price": "5,200",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/germany",
+    "tab": "default",
+    "name": "Enterprise VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "200 GB NVMe Storage",
+      "8 TB Bandwidth"
+    ],
+    "features": [
+      "1 Gbps Uplink",
+      "4x IPv4",
+      "/64 IPv6",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "Premium Support",
+      "Advanced DDoS Protection"
+    ],
+    "currency": "PKR",
+    "price": "9,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "default",
+    "name": "Starter Linux VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "default",
+    "name": "Business Linux VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "default",
+    "name": "Professional Linux VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,200",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "default",
+    "name": "Enterprise Linux VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "Pakistan VPS",
+    "name": "Starter Linux VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "Pakistan VPS",
+    "name": "Business Linux VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "Pakistan VPS",
+    "name": "Professional Linux VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,200",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "Pakistan VPS",
+    "name": "Enterprise Linux VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "USA VPS",
+    "name": "Starter Linux VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "USA VPS",
+    "name": "Business Linux VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "USA VPS",
+    "name": "Professional Linux VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,200",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "USA VPS",
+    "name": "Enterprise Linux VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "UK VPS",
+    "name": "Starter Linux VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "UK VPS",
+    "name": "Business Linux VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "UK VPS",
+    "name": "Professional Linux VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,200",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "UK VPS",
+    "name": "Enterprise Linux VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "Australia VPS",
+    "name": "Starter Linux VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "1 vCPU Cores",
+      "25 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "Australia VPS",
+    "name": "Business Linux VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "40 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "Australia VPS",
+    "name": "Professional Linux VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "60 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "5,200",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "Australia VPS",
+    "name": "Enterprise Linux VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "6 vCPU Cores",
+      "120 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "7,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "Canada VPS",
+    "name": "Starter Linux VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "Canada VPS",
+    "name": "Business Linux VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "3 vCPU Cores",
+      "35 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "Canada VPS",
+    "name": "Professional Linux VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "55 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,800",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "Canada VPS",
+    "name": "Enterprise Linux VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "110 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,900",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "Dubai VPS",
+    "name": "Starter Linux VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "1 vCPU Cores",
+      "25 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "Dubai VPS",
+    "name": "Business Linux VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,900",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "Dubai VPS",
+    "name": "Professional Linux VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "Dubai VPS",
+    "name": "Enterprise Linux VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "200 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "8,400",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "Germany VPS",
+    "name": "Starter Linux VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "1 vCPU Cores",
+      "25 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "Germany VPS",
+    "name": "Business Linux VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "Germany VPS",
+    "name": "Professional Linux VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,800",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "Germany VPS",
+    "name": "Enterprise Linux VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "200 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "8,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "Singapore VPS",
+    "name": "Starter Linux VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "1 vCPU Cores",
+      "25 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "Singapore VPS",
+    "name": "Business Linux VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "Singapore VPS",
+    "name": "Professional Linux VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "5,200",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/linux",
+    "tab": "Singapore VPS",
+    "name": "Enterprise Linux VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "200 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Root Access",
+      "99.9% Uptime",
+      "Choice of Linux OS",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "8,100",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/pakistan",
+    "tab": "default",
+    "name": "Starter VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage",
+      "1 TB Bandwidth"
+    ],
+    "features": [
+      "1 Gbps Uplink",
+      "1x IPv4",
+      "/64 IPv6",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,300",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/pakistan",
+    "tab": "default",
+    "name": "Business VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage",
+      "2 TB Bandwidth"
+    ],
+    "features": [
+      "1 Gbps Uplink",
+      "1x IPv4",
+      "/64 IPv6",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "24/7 Support",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "3,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/pakistan",
+    "tab": "default",
+    "name": "Professional VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage",
+      "4 TB Bandwidth"
+    ],
+    "features": [
+      "1 Gbps Uplink",
+      "2x IPv4",
+      "/64 IPv6",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "Priority Support",
+      "DDoS Protection"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/pakistan",
+    "tab": "default",
+    "name": "Enterprise VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage",
+      "8 TB Bandwidth"
+    ],
+    "features": [
+      "1 Gbps Uplink",
+      "4x IPv4",
+      "/64 IPv6",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "Premium Support",
+      "Advanced DDoS Protection"
+    ],
+    "currency": "PKR",
+    "price": "8,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/uk",
+    "tab": "default",
+    "name": "Starter VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "1 vCPU Cores",
+      "25 GB NVMe Storage",
+      "1 TB Bandwidth"
+    ],
+    "features": [
+      "1 Gbps Uplink",
+      "1x IPv4",
+      "/64 IPv6",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/uk",
+    "tab": "default",
+    "name": "Business VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "50 GB NVMe Storage",
+      "2 TB Bandwidth"
+    ],
+    "features": [
+      "1 Gbps Uplink",
+      "1x IPv4",
+      "/64 IPv6",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "24/7 Support",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "3,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/uk",
+    "tab": "default",
+    "name": "Professional VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "100 GB NVMe Storage",
+      "4 TB Bandwidth"
+    ],
+    "features": [
+      "1 Gbps Uplink",
+      "2x IPv4",
+      "/64 IPv6",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "Priority Support",
+      "DDoS Protection"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/uk",
+    "tab": "default",
+    "name": "Enterprise VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "200 GB NVMe Storage",
+      "8 TB Bandwidth"
+    ],
+    "features": [
+      "1 Gbps Uplink",
+      "4x IPv4",
+      "/64 IPv6",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "Premium Support",
+      "Advanced DDoS Protection"
+    ],
+    "currency": "PKR",
+    "price": "8,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/usa",
+    "tab": "default",
+    "name": "Starter VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "1 vCPU Cores",
+      "25 GB NVMe Storage",
+      "1 TB Bandwidth"
+    ],
+    "features": [
+      "1 Gbps Uplink",
+      "1x IPv4",
+      "/64 IPv6",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,600",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/usa",
+    "tab": "default",
+    "name": "Business VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "50 GB NVMe Storage",
+      "2 TB Bandwidth"
+    ],
+    "features": [
+      "1 Gbps Uplink",
+      "1x IPv4",
+      "/64 IPv6",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "24/7 Support",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/usa",
+    "tab": "default",
+    "name": "Professional VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "100 GB NVMe Storage",
+      "4 TB Bandwidth"
+    ],
+    "features": [
+      "1 Gbps Uplink",
+      "2x IPv4",
+      "/64 IPv6",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "Priority Support",
+      "DDoS Protection"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/usa",
+    "tab": "default",
+    "name": "Enterprise VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "200 GB NVMe Storage",
+      "8 TB Bandwidth"
+    ],
+    "features": [
+      "1 Gbps Uplink",
+      "4x IPv4",
+      "/64 IPv6",
+      "Free Setup",
+      "Instant Delivery",
+      "Windows/Linux Support",
+      "Premium Support",
+      "Advanced DDoS Protection"
+    ],
+    "currency": "PKR",
+    "price": "8,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "default",
+    "name": "Starter VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "default",
+    "name": "Business VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "default",
+    "name": "Professional VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "default",
+    "name": "Enterprise VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "Pakistan VPS",
+    "name": "Starter VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "Pakistan VPS",
+    "name": "Business VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "Pakistan VPS",
+    "name": "Professional VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "Pakistan VPS",
+    "name": "Enterprise VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "USA VPS",
+    "name": "Starter VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "USA VPS",
+    "name": "Business VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "USA VPS",
+    "name": "Professional VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "USA VPS",
+    "name": "Enterprise VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "UK VPS",
+    "name": "Starter VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,700",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "UK VPS",
+    "name": "Business VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "30 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "UK VPS",
+    "name": "Professional VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,500",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "UK VPS",
+    "name": "Enterprise VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "6,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "Australia VPS",
+    "name": "Starter VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "1 vCPU Cores",
+      "25 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "Australia VPS",
+    "name": "Business VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "40 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "Australia VPS",
+    "name": "Professional VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "60 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "5,600",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "Australia VPS",
+    "name": "Enterprise VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "6 vCPU Cores",
+      "120 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "8,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "Canada VPS",
+    "name": "Starter VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "2 vCPU Cores",
+      "20 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "Canada VPS",
+    "name": "Business VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "3 vCPU Cores",
+      "35 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "Canada VPS",
+    "name": "Professional VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "55 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "5,200",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "Canada VPS",
+    "name": "Enterprise VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "110 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "7,400",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "Dubai VPS",
+    "name": "Starter VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "1 vCPU Cores",
+      "25 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "1,900",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "Dubai VPS",
+    "name": "Business VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "Dubai VPS",
+    "name": "Professional VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "4,800",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "Dubai VPS",
+    "name": "Enterprise VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "200 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "8,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "Germany VPS",
+    "name": "Starter VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "1 vCPU Cores",
+      "25 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "Germany VPS",
+    "name": "Business VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,500",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "Germany VPS",
+    "name": "Professional VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "5,200",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "Germany VPS",
+    "name": "Enterprise VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "200 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "9,000",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "Singapore VPS",
+    "name": "Starter VPS",
+    "location": "",
+    "specs": [
+      "2 GB RAM",
+      "1 vCPU Cores",
+      "25 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "2,200",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "Singapore VPS",
+    "name": "Business VPS",
+    "location": "",
+    "specs": [
+      "4 GB RAM",
+      "2 vCPU Cores",
+      "50 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "Instant Setup",
+      "24/7 Support"
+    ],
+    "currency": "PKR",
+    "price": "3,800",
+    "period": "Billed Monthly",
+    "popular": false
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "Singapore VPS",
+    "name": "Professional VPS",
+    "location": "",
+    "specs": [
+      "8 GB RAM",
+      "4 vCPU Cores",
+      "100 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "Instant Setup",
+      "Priority Support"
+    ],
+    "currency": "PKR",
+    "price": "5,600",
+    "period": "Billed Monthly",
+    "popular": true
+  },
+  {
+    "path": "/vps/windows",
+    "tab": "Singapore VPS",
+    "name": "Enterprise VPS",
+    "location": "",
+    "specs": [
+      "16 GB RAM",
+      "8 vCPU Cores",
+      "200 GB NVMe Storage"
+    ],
+    "features": [
+      "Full Admin RDP Access",
+      "99.9% Uptime",
+      "Free Windows OS",
+      "Instant Setup",
+      "Premium Support"
+    ],
+    "currency": "PKR",
+    "price": "8,500",
+    "period": "Billed Monthly",
+    "popular": false
+  }
+]

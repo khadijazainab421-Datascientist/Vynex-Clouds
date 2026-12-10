@@ -1,0 +1,1046 @@
+[
+  {
+    "path": "/",
+    "status": 200,
+    "tabs": 5,
+    "file": "audit/live-pricing/home.html"
+  },
+  {
+    "path": "/about",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/about.html"
+  },
+  {
+    "path": "/apps/almalinux",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__almalinux.html"
+  },
+  {
+    "path": "/apps/bigbluebutton",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__bigbluebutton.html"
+  },
+  {
+    "path": "/apps/botting",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__botting.html"
+  },
+  {
+    "path": "/apps/crm",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__crm.html"
+  },
+  {
+    "path": "/apps/database",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__database.html"
+  },
+  {
+    "path": "/apps/debian",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__debian.html"
+  },
+  {
+    "path": "/apps/docker",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__docker.html"
+  },
+  {
+    "path": "/apps/ecommerce",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__ecommerce.html"
+  },
+  {
+    "path": "/apps/emulator",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__emulator.html"
+  },
+  {
+    "path": "/apps/erp",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__erp.html"
+  },
+  {
+    "path": "/apps/forex",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__forex.html"
+  },
+  {
+    "path": "/apps/moodle",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__moodle.html"
+  },
+  {
+    "path": "/apps/n8n",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__n8n.html"
+  },
+  {
+    "path": "/apps/nodejs",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__nodejs.html"
+  },
+  {
+    "path": "/apps/odoo",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__odoo.html"
+  },
+  {
+    "path": "/apps/streaming",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__streaming.html"
+  },
+  {
+    "path": "/apps/tiktok",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__tiktok.html"
+  },
+  {
+    "path": "/apps/ubuntu",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__ubuntu.html"
+  },
+  {
+    "path": "/apps/wireguard",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__wireguard.html"
+  },
+  {
+    "path": "/colocation/1u-usa",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/colocation__1u-usa.html"
+  },
+  {
+    "path": "/colocation/2u-usa",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/colocation__2u-usa.html"
+  },
+  {
+    "path": "/colocation/full-rack-usa",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/colocation__full-rack-usa.html"
+  },
+  {
+    "path": "/colocation/half-rack-usa",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/colocation__half-rack-usa.html"
+  },
+  {
+    "path": "/contact",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/contact.html"
+  },
+  {
+    "path": "/dedicated-servers",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/dedicated-servers.html"
+  },
+  {
+    "path": "/email/business",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/email__business.html"
+  },
+  {
+    "path": "/email/google-workspace",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/email__google-workspace.html"
+  },
+  {
+    "path": "/email/microsoft-365",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/email__microsoft-365.html"
+  },
+  {
+    "path": "/hosting/cloud-panel",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/hosting__cloud-panel.html"
+  },
+  {
+    "path": "/hosting/cpanel",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/hosting__cpanel.html"
+  },
+  {
+    "path": "/privacy-policy",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/privacy-policy.html"
+  },
+  {
+    "path": "/rdp/australia",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/rdp__australia.html"
+  },
+  {
+    "path": "/rdp/canada",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/rdp__canada.html"
+  },
+  {
+    "path": "/rdp/dubai",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/rdp__dubai.html"
+  },
+  {
+    "path": "/rdp/germany",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/rdp__germany.html"
+  },
+  {
+    "path": "/rdp/pakistan",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/rdp__pakistan.html"
+  },
+  {
+    "path": "/rdp/singapore",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/rdp__singapore.html"
+  },
+  {
+    "path": "/rdp/uk",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/rdp__uk.html"
+  },
+  {
+    "path": "/rdp/usa",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/rdp__usa.html"
+  },
+  {
+    "path": "/rdp/windows-10",
+    "status": 200,
+    "tabs": 8,
+    "file": "audit/live-pricing/rdp__windows-10.html"
+  },
+  {
+    "path": "/rdp/windows-server",
+    "status": 200,
+    "tabs": 8,
+    "file": "audit/live-pricing/rdp__windows-server.html"
+  },
+  {
+    "path": "/refund-policy",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/refund-policy.html"
+  },
+  {
+    "path": "/sitemap",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/sitemap.html"
+  },
+  {
+    "path": "/ssl",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/ssl.html"
+  },
+  {
+    "path": "/terms-of-service",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/terms-of-service.html"
+  },
+  {
+    "path": "/vps/australia",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/vps__australia.html"
+  },
+  {
+    "path": "/vps/canada",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/vps__canada.html"
+  },
+  {
+    "path": "/vps/cpanel",
+    "status": 200,
+    "tabs": 8,
+    "file": "audit/live-pricing/vps__cpanel.html"
+  },
+  {
+    "path": "/vps/dubai",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/vps__dubai.html"
+  },
+  {
+    "path": "/vps/germany",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/vps__germany.html"
+  },
+  {
+    "path": "/vps/gpu",
+    "status": 200,
+    "tabs": 8,
+    "file": "audit/live-pricing/vps__gpu.html"
+  },
+  {
+    "path": "/vps/linux",
+    "status": 200,
+    "tabs": 8,
+    "file": "audit/live-pricing/vps__linux.html"
+  },
+  {
+    "path": "/vps/pakistan",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/vps__pakistan.html"
+  },
+  {
+    "path": "/vps/singapore",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/vps__singapore.html"
+  },
+  {
+    "path": "/vps/uk",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/vps__uk.html"
+  },
+  {
+    "path": "/vps/usa",
+    "status": 200,
+    "tabs": 0,
+    "file": "audit/live-pricing/vps__usa.html"
+  },
+  {
+    "path": "/vps/windows",
+    "status": 200,
+    "tabs": 8,
+    "file": "audit/live-pricing/vps__windows.html"
+  },
+  {
+    "path": "/apps/almalinux/australia",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__almalinux__australia.html"
+  },
+  {
+    "path": "/apps/almalinux/canada",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__almalinux__canada.html"
+  },
+  {
+    "path": "/apps/almalinux/pakistan",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__almalinux__pakistan.html"
+  },
+  {
+    "path": "/apps/almalinux/uk",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__almalinux__uk.html"
+  },
+  {
+    "path": "/apps/almalinux/usa",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__almalinux__usa.html"
+  },
+  {
+    "path": "/apps/bigbluebutton/australia",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__bigbluebutton__australia.html"
+  },
+  {
+    "path": "/apps/bigbluebutton/canada",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__bigbluebutton__canada.html"
+  },
+  {
+    "path": "/apps/bigbluebutton/pakistan",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__bigbluebutton__pakistan.html"
+  },
+  {
+    "path": "/apps/bigbluebutton/uk",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__bigbluebutton__uk.html"
+  },
+  {
+    "path": "/apps/bigbluebutton/usa",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__bigbluebutton__usa.html"
+  },
+  {
+    "path": "/apps/botting/australia",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__botting__australia.html"
+  },
+  {
+    "path": "/apps/botting/canada",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__botting__canada.html"
+  },
+  {
+    "path": "/apps/botting/pakistan",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__botting__pakistan.html"
+  },
+  {
+    "path": "/apps/botting/uk",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__botting__uk.html"
+  },
+  {
+    "path": "/apps/botting/usa",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__botting__usa.html"
+  },
+  {
+    "path": "/apps/centos",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__centos.html"
+  },
+  {
+    "path": "/apps/crm/australia",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__crm__australia.html"
+  },
+  {
+    "path": "/apps/crm/canada",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__crm__canada.html"
+  },
+  {
+    "path": "/apps/crm/pakistan",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__crm__pakistan.html"
+  },
+  {
+    "path": "/apps/crm/uk",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__crm__uk.html"
+  },
+  {
+    "path": "/apps/crm/usa",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__crm__usa.html"
+  },
+  {
+    "path": "/apps/database/australia",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__database__australia.html"
+  },
+  {
+    "path": "/apps/database/canada",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__database__canada.html"
+  },
+  {
+    "path": "/apps/database/pakistan",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__database__pakistan.html"
+  },
+  {
+    "path": "/apps/database/uk",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__database__uk.html"
+  },
+  {
+    "path": "/apps/database/usa",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__database__usa.html"
+  },
+  {
+    "path": "/apps/debian/australia",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__debian__australia.html"
+  },
+  {
+    "path": "/apps/debian/canada",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__debian__canada.html"
+  },
+  {
+    "path": "/apps/debian/pakistan",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__debian__pakistan.html"
+  },
+  {
+    "path": "/apps/debian/uk",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__debian__uk.html"
+  },
+  {
+    "path": "/apps/debian/usa",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__debian__usa.html"
+  },
+  {
+    "path": "/apps/docker/australia",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__docker__australia.html"
+  },
+  {
+    "path": "/apps/docker/canada",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__docker__canada.html"
+  },
+  {
+    "path": "/apps/docker/pakistan",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__docker__pakistan.html"
+  },
+  {
+    "path": "/apps/docker/uk",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__docker__uk.html"
+  },
+  {
+    "path": "/apps/docker/usa",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__docker__usa.html"
+  },
+  {
+    "path": "/apps/ecommerce/australia",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__ecommerce__australia.html"
+  },
+  {
+    "path": "/apps/ecommerce/canada",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__ecommerce__canada.html"
+  },
+  {
+    "path": "/apps/ecommerce/pakistan",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__ecommerce__pakistan.html"
+  },
+  {
+    "path": "/apps/ecommerce/uk",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__ecommerce__uk.html"
+  },
+  {
+    "path": "/apps/ecommerce/usa",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__ecommerce__usa.html"
+  },
+  {
+    "path": "/apps/fedora",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__fedora.html"
+  },
+  {
+    "path": "/apps/forex/australia",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__forex__australia.html"
+  },
+  {
+    "path": "/apps/forex/canada",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__forex__canada.html"
+  },
+  {
+    "path": "/apps/forex/pakistan",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__forex__pakistan.html"
+  },
+  {
+    "path": "/apps/forex/uk",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__forex__uk.html"
+  },
+  {
+    "path": "/apps/forex/usa",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__forex__usa.html"
+  },
+  {
+    "path": "/apps/moodle/australia",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__moodle__australia.html"
+  },
+  {
+    "path": "/apps/moodle/canada",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__moodle__canada.html"
+  },
+  {
+    "path": "/apps/moodle/pakistan",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__moodle__pakistan.html"
+  },
+  {
+    "path": "/apps/moodle/uk",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__moodle__uk.html"
+  },
+  {
+    "path": "/apps/moodle/usa",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__moodle__usa.html"
+  },
+  {
+    "path": "/apps/n8n/australia",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__n8n__australia.html"
+  },
+  {
+    "path": "/apps/n8n/canada",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__n8n__canada.html"
+  },
+  {
+    "path": "/apps/n8n/pakistan",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__n8n__pakistan.html"
+  },
+  {
+    "path": "/apps/n8n/uk",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__n8n__uk.html"
+  },
+  {
+    "path": "/apps/n8n/usa",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__n8n__usa.html"
+  },
+  {
+    "path": "/apps/nodejs/australia",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__nodejs__australia.html"
+  },
+  {
+    "path": "/apps/nodejs/canada",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__nodejs__canada.html"
+  },
+  {
+    "path": "/apps/nodejs/pakistan",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__nodejs__pakistan.html"
+  },
+  {
+    "path": "/apps/nodejs/uk",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__nodejs__uk.html"
+  },
+  {
+    "path": "/apps/nodejs/usa",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__nodejs__usa.html"
+  },
+  {
+    "path": "/apps/odoo/australia",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__odoo__australia.html"
+  },
+  {
+    "path": "/apps/odoo/canada",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__odoo__canada.html"
+  },
+  {
+    "path": "/apps/odoo/pakistan",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__odoo__pakistan.html"
+  },
+  {
+    "path": "/apps/odoo/uk",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__odoo__uk.html"
+  },
+  {
+    "path": "/apps/odoo/usa",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__odoo__usa.html"
+  },
+  {
+    "path": "/apps/rocky",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__rocky.html"
+  },
+  {
+    "path": "/apps/social-media",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__social-media.html"
+  },
+  {
+    "path": "/apps/streaming/australia",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__streaming__australia.html"
+  },
+  {
+    "path": "/apps/streaming/canada",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__streaming__canada.html"
+  },
+  {
+    "path": "/apps/streaming/pakistan",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__streaming__pakistan.html"
+  },
+  {
+    "path": "/apps/streaming/uk",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__streaming__uk.html"
+  },
+  {
+    "path": "/apps/streaming/usa",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__streaming__usa.html"
+  },
+  {
+    "path": "/apps/tiktok/australia",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__tiktok__australia.html"
+  },
+  {
+    "path": "/apps/tiktok/canada",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__tiktok__canada.html"
+  },
+  {
+    "path": "/apps/tiktok/pakistan",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__tiktok__pakistan.html"
+  },
+  {
+    "path": "/apps/tiktok/uk",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__tiktok__uk.html"
+  },
+  {
+    "path": "/apps/tiktok/usa",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__tiktok__usa.html"
+  },
+  {
+    "path": "/apps/ubuntu/australia",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__ubuntu__australia.html"
+  },
+  {
+    "path": "/apps/ubuntu/canada",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__ubuntu__canada.html"
+  },
+  {
+    "path": "/apps/ubuntu/pakistan",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__ubuntu__pakistan.html"
+  },
+  {
+    "path": "/apps/ubuntu/uk",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__ubuntu__uk.html"
+  },
+  {
+    "path": "/apps/ubuntu/usa",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__ubuntu__usa.html"
+  },
+  {
+    "path": "/apps/woocommerce",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__woocommerce.html"
+  },
+  {
+    "path": "/apps/wordpress",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/apps__wordpress.html"
+  },
+  {
+    "path": "/email/business/australia",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/email__business__australia.html"
+  },
+  {
+    "path": "/email/business/canada",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/email__business__canada.html"
+  },
+  {
+    "path": "/email/business/pakistan",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/email__business__pakistan.html"
+  },
+  {
+    "path": "/email/business/uk",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/email__business__uk.html"
+  },
+  {
+    "path": "/email/business/usa",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/email__business__usa.html"
+  },
+  {
+    "path": "/email/google-workspace/australia",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/email__google-workspace__australia.html"
+  },
+  {
+    "path": "/email/google-workspace/canada",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/email__google-workspace__canada.html"
+  },
+  {
+    "path": "/email/google-workspace/pakistan",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/email__google-workspace__pakistan.html"
+  },
+  {
+    "path": "/email/google-workspace/uk",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/email__google-workspace__uk.html"
+  },
+  {
+    "path": "/email/google-workspace/usa",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/email__google-workspace__usa.html"
+  },
+  {
+    "path": "/email/microsoft-365/australia",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/email__microsoft-365__australia.html"
+  },
+  {
+    "path": "/email/microsoft-365/canada",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/email__microsoft-365__canada.html"
+  },
+  {
+    "path": "/email/microsoft-365/pakistan",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/email__microsoft-365__pakistan.html"
+  },
+  {
+    "path": "/email/microsoft-365/uk",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/email__microsoft-365__uk.html"
+  },
+  {
+    "path": "/email/microsoft-365/usa",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/email__microsoft-365__usa.html"
+  },
+  {
+    "path": "/hosting/cloud-panel/australia",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/hosting__cloud-panel__australia.html"
+  },
+  {
+    "path": "/hosting/cloud-panel/canada",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/hosting__cloud-panel__canada.html"
+  },
+  {
+    "path": "/hosting/cloud-panel/pakistan",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/hosting__cloud-panel__pakistan.html"
+  },
+  {
+    "path": "/hosting/cloud-panel/uk",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/hosting__cloud-panel__uk.html"
+  },
+  {
+    "path": "/hosting/cloud-panel/usa",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/hosting__cloud-panel__usa.html"
+  },
+  {
+    "path": "/hosting/cpanel/australia",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/hosting__cpanel__australia.html"
+  },
+  {
+    "path": "/hosting/cpanel/canada",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/hosting__cpanel__canada.html"
+  },
+  {
+    "path": "/hosting/cpanel/pakistan",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/hosting__cpanel__pakistan.html"
+  },
+  {
+    "path": "/hosting/cpanel/uk",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/hosting__cpanel__uk.html"
+  },
+  {
+    "path": "/hosting/cpanel/usa",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/hosting__cpanel__usa.html"
+  },
+  {
+    "path": "/rdp/uae",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/rdp__uae.html"
+  },
+  {
+    "path": "/rdp/windows-11",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/rdp__windows-11.html"
+  },
+  {
+    "path": "/vps/cloudlinux",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/vps__cloudlinux.html"
+  },
+  {
+    "path": "/vps/uae",
+    "status": 404,
+    "tabs": 0,
+    "file": "audit/live-pricing/vps__uae.html"
+  }
+]

@@ -1,0 +1,20 @@
+# Source project deployment. Netlify installs npm dependencies before this build.
+[build]
+  command = "npx playwright install --with-deps chromium && npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Existing prerendered routes/assets take precedence over this SPA fallback.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+  force = false
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

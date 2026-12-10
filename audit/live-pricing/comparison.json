@@ -1,0 +1,1282 @@
+{
+  "changes": [
+    {
+      "path": "/",
+      "tab": "default",
+      "index": 0,
+      "changes": {
+        "price": {
+          "old": "1,700",
+          "live": "2,300"
+        }
+      }
+    },
+    {
+      "path": "/",
+      "tab": "default",
+      "index": 1,
+      "changes": {
+        "price": {
+          "old": "3,000",
+          "live": "3,300"
+        }
+      }
+    },
+    {
+      "path": "/",
+      "tab": "default",
+      "index": 2,
+      "changes": {
+        "price": {
+          "old": "4,500",
+          "live": "6,500"
+        }
+      }
+    },
+    {
+      "path": "/",
+      "tab": "default",
+      "index": 3,
+      "changes": {
+        "price": {
+          "old": "6,500",
+          "live": "8,000"
+        }
+      }
+    },
+    {
+      "path": "/",
+      "tab": "Pakistan VPS",
+      "index": 0,
+      "changes": {
+        "price": {
+          "old": "1,700",
+          "live": "2,300"
+        }
+      }
+    },
+    {
+      "path": "/",
+      "tab": "Pakistan VPS",
+      "index": 1,
+      "changes": {
+        "price": {
+          "old": "3,000",
+          "live": "3,300"
+        }
+      }
+    },
+    {
+      "path": "/",
+      "tab": "Pakistan VPS",
+      "index": 2,
+      "changes": {
+        "price": {
+          "old": "4,500",
+          "live": "6,500"
+        }
+      }
+    },
+    {
+      "path": "/",
+      "tab": "Pakistan VPS",
+      "index": 3,
+      "changes": {
+        "price": {
+          "old": "6,500",
+          "live": "8,000"
+        }
+      }
+    },
+    {
+      "path": "/",
+      "tab": "USA VPS",
+      "index": 0,
+      "changes": {
+        "price": {
+          "old": "1,700",
+          "live": "1,600"
+        }
+      }
+    },
+    {
+      "path": "/",
+      "tab": "UK VPS",
+      "index": 0,
+      "changes": {
+        "price": {
+          "old": "1,700",
+          "live": "1,800"
+        }
+      }
+    },
+    {
+      "path": "/",
+      "tab": "UK VPS",
+      "index": 1,
+      "changes": {
+        "price": {
+          "old": "3,000",
+          "live": "3,200"
+        }
+      }
+    },
+    {
+      "path": "/",
+      "tab": "UK VPS",
+      "index": 3,
+      "changes": {
+        "price": {
+          "old": "6,500",
+          "live": "8,000"
+        }
+      }
+    },
+    {
+      "path": "/",
+      "tab": "Australia VPS",
+      "index": 0,
+      "changes": {
+        "specs": {
+          "old": [
+            "2 GB RAM",
+            "1 vCPU Cores",
+            "25 GB NVMe Storage"
+          ],
+          "live": [
+            "4 GB RAM",
+            "2 vCPU Cores",
+            "40 GB NVMe Storage"
+          ]
+        },
+        "price": {
+          "old": "2,200",
+          "live": "3,800"
+        }
+      }
+    },
+    {
+      "path": "/",
+      "tab": "Australia VPS",
+      "index": 1,
+      "changes": {
+        "specs": {
+          "old": [
+            "4 GB RAM",
+            "2 vCPU Cores",
+            "40 GB NVMe Storage"
+          ],
+          "live": [
+            "8 GB RAM",
+            "4 vCPU Cores",
+            "60 GB NVMe Storage"
+          ]
+        },
+        "price": {
+          "old": "3,800",
+          "live": "5,600"
+        }
+      }
+    },
+    {
+      "path": "/",
+      "tab": "Australia VPS",
+      "index": 2,
+      "changes": {
+        "specs": {
+          "old": [
+            "8 GB RAM",
+            "4 vCPU Cores",
+            "60 GB NVMe Storage"
+          ],
+          "live": [
+            "16 GB RAM",
+            "6 vCPU Cores",
+            "120 GB NVMe Storage"
+          ]
+        },
+        "price": {
+          "old": "5,600",
+          "live": "8,200"
+        }
+      }
+    },
+    {
+      "path": "/",
+      "tab": "Canada VPS",
+      "index": 0,
+      "changes": {
+        "price": {
+          "old": "2,000",
+          "live": "1,800"
+        }
+      }
+    },
+    {
+      "path": "/",
+      "tab": "Canada VPS",
+      "index": 1,
+      "changes": {
+        "price": {
+          "old": "3,500",
+          "live": "3,200"
+        }
+      }
+    },
+    {
+      "path": "/",
+      "tab": "Canada VPS",
+      "index": 2,
+      "changes": {
+        "price": {
+          "old": "5,200",
+          "live": "5,500"
+        }
+      }
+    },
+    {
+      "path": "/",
+      "tab": "Canada VPS",
+      "index": 3,
+      "changes": {
+        "price": {
+          "old": "7,400",
+          "live": "8,000"
+        }
+      }
+    },
+    {
+      "path": "/vps/dubai",
+      "tab": "default",
+      "index": 1,
+      "changes": {
+        "price": {
+          "old": "3,200",
+          "live": "6,500"
+        }
+      }
+    },
+    {
+      "path": "/vps/dubai",
+      "tab": "default",
+      "index": 2,
+      "changes": {
+        "price": {
+          "old": "4,800",
+          "live": "8,000"
+        }
+      }
+    },
+    {
+      "path": "/vps/dubai",
+      "tab": "default",
+      "index": 3,
+      "changes": {
+        "price": {
+          "old": "8,800",
+          "live": "9,500"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "default",
+      "index": 0,
+      "changes": {
+        "price": {
+          "old": "1,500",
+          "live": "2,300"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "default",
+      "index": 1,
+      "changes": {
+        "price": {
+          "old": "2,700",
+          "live": "3,300"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "default",
+      "index": 2,
+      "changes": {
+        "price": {
+          "old": "4,200",
+          "live": "6,500"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "default",
+      "index": 3,
+      "changes": {
+        "price": {
+          "old": "6,000",
+          "live": "8,000"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "Pakistan VPS",
+      "index": 0,
+      "changes": {
+        "price": {
+          "old": "1,500",
+          "live": "2,300"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "Pakistan VPS",
+      "index": 1,
+      "changes": {
+        "price": {
+          "old": "2,700",
+          "live": "3,300"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "Pakistan VPS",
+      "index": 2,
+      "changes": {
+        "price": {
+          "old": "4,200",
+          "live": "6,500"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "Pakistan VPS",
+      "index": 3,
+      "changes": {
+        "price": {
+          "old": "6,000",
+          "live": "8,000"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "USA VPS",
+      "index": 0,
+      "changes": {
+        "price": {
+          "old": "1,500",
+          "live": "1,600"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "USA VPS",
+      "index": 1,
+      "changes": {
+        "price": {
+          "old": "2,700",
+          "live": "3,000"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "USA VPS",
+      "index": 2,
+      "changes": {
+        "price": {
+          "old": "4,200",
+          "live": "4,500"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "USA VPS",
+      "index": 3,
+      "changes": {
+        "price": {
+          "old": "6,000",
+          "live": "6,500"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "UK VPS",
+      "index": 0,
+      "changes": {
+        "price": {
+          "old": "1,500",
+          "live": "1,800"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "UK VPS",
+      "index": 1,
+      "changes": {
+        "price": {
+          "old": "2,700",
+          "live": "3,200"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "UK VPS",
+      "index": 2,
+      "changes": {
+        "price": {
+          "old": "4,200",
+          "live": "4,800"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "UK VPS",
+      "index": 3,
+      "changes": {
+        "price": {
+          "old": "6,000",
+          "live": "8,000"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "Australia VPS",
+      "index": 0,
+      "changes": {
+        "specs": {
+          "old": [
+            "2 GB RAM",
+            "1 vCPU Cores",
+            "25 GB NVMe Storage"
+          ],
+          "live": [
+            "4 GB RAM",
+            "2 vCPU Cores",
+            "40 GB NVMe Storage"
+          ]
+        },
+        "price": {
+          "old": "2,000",
+          "live": "3,800"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "Australia VPS",
+      "index": 1,
+      "changes": {
+        "specs": {
+          "old": [
+            "4 GB RAM",
+            "2 vCPU Cores",
+            "40 GB NVMe Storage"
+          ],
+          "live": [
+            "8 GB RAM",
+            "4 vCPU Cores",
+            "60 GB NVMe Storage"
+          ]
+        },
+        "price": {
+          "old": "3,500",
+          "live": "5,600"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "Australia VPS",
+      "index": 2,
+      "changes": {
+        "specs": {
+          "old": [
+            "8 GB RAM",
+            "4 vCPU Cores",
+            "60 GB NVMe Storage"
+          ],
+          "live": [
+            "16 GB RAM",
+            "6 vCPU Cores",
+            "120 GB NVMe Storage"
+          ]
+        },
+        "price": {
+          "old": "5,200",
+          "live": "8,200"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "Australia VPS",
+      "index": 3,
+      "changes": {
+        "price": {
+          "old": "7,800",
+          "live": "8,200"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "Canada VPS",
+      "index": 3,
+      "changes": {
+        "price": {
+          "old": "6,900",
+          "live": "8,000"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "Dubai VPS",
+      "index": 0,
+      "changes": {
+        "specs": {
+          "old": [
+            "2 GB RAM",
+            "1 vCPU Cores",
+            "25 GB NVMe Storage"
+          ],
+          "live": [
+            "4 GB RAM",
+            "2 vCPU Cores",
+            "50 GB NVMe Storage"
+          ]
+        },
+        "price": {
+          "old": "1,700",
+          "live": "5,500"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "Dubai VPS",
+      "index": 1,
+      "changes": {
+        "specs": {
+          "old": [
+            "4 GB RAM",
+            "2 vCPU Cores",
+            "50 GB NVMe Storage"
+          ],
+          "live": [
+            "8 GB RAM",
+            "4 vCPU Cores",
+            "100 GB NVMe Storage"
+          ]
+        },
+        "price": {
+          "old": "2,900",
+          "live": "6,500"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "Dubai VPS",
+      "index": 2,
+      "changes": {
+        "specs": {
+          "old": [
+            "8 GB RAM",
+            "4 vCPU Cores",
+            "100 GB NVMe Storage"
+          ],
+          "live": [
+            "16 GB RAM",
+            "8 vCPU Cores",
+            "200 GB NVMe Storage"
+          ]
+        },
+        "price": {
+          "old": "4,500",
+          "live": "8,000"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "Dubai VPS",
+      "index": 3,
+      "changes": {
+        "price": {
+          "old": "8,400",
+          "live": "9,500"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "Germany VPS",
+      "index": 0,
+      "changes": {
+        "specs": {
+          "old": [
+            "2 GB RAM",
+            "1 vCPU Cores",
+            "25 GB NVMe Storage"
+          ],
+          "live": [
+            "4 GB RAM",
+            "2 vCPU Cores",
+            "50 GB NVMe Storage"
+          ]
+        },
+        "price": {
+          "old": "1,800",
+          "live": "3,200"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "Germany VPS",
+      "index": 1,
+      "changes": {
+        "specs": {
+          "old": [
+            "4 GB RAM",
+            "2 vCPU Cores",
+            "50 GB NVMe Storage"
+          ],
+          "live": [
+            "8 GB RAM",
+            "4 vCPU Cores",
+            "100 GB NVMe Storage"
+          ]
+        },
+        "price": {
+          "old": "3,200",
+          "live": "5,600"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "Germany VPS",
+      "index": 2,
+      "changes": {
+        "specs": {
+          "old": [
+            "8 GB RAM",
+            "4 vCPU Cores",
+            "100 GB NVMe Storage"
+          ],
+          "live": [
+            "16 GB RAM",
+            "8 vCPU Cores",
+            "200 GB NVMe Storage"
+          ]
+        },
+        "price": {
+          "old": "4,800",
+          "live": "8,200"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "Germany VPS",
+      "index": 3,
+      "changes": {
+        "price": {
+          "old": "8,500",
+          "live": "8,200"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "Singapore VPS",
+      "index": 0,
+      "changes": {
+        "specs": {
+          "old": [
+            "2 GB RAM",
+            "1 vCPU Cores",
+            "25 GB NVMe Storage"
+          ],
+          "live": [
+            "4 GB RAM",
+            "2 vCPU Cores",
+            "50 GB NVMe Storage"
+          ]
+        },
+        "price": {
+          "old": "2,000",
+          "live": "3,800"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "Singapore VPS",
+      "index": 1,
+      "changes": {
+        "specs": {
+          "old": [
+            "4 GB RAM",
+            "2 vCPU Cores",
+            "50 GB NVMe Storage"
+          ],
+          "live": [
+            "8 GB RAM",
+            "4 vCPU Cores",
+            "100 GB NVMe Storage"
+          ]
+        },
+        "price": {
+          "old": "3,500",
+          "live": "5,600"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "Singapore VPS",
+      "index": 2,
+      "changes": {
+        "specs": {
+          "old": [
+            "8 GB RAM",
+            "4 vCPU Cores",
+            "100 GB NVMe Storage"
+          ],
+          "live": [
+            "16 GB RAM",
+            "8 vCPU Cores",
+            "200 GB NVMe Storage"
+          ]
+        },
+        "price": {
+          "old": "5,200",
+          "live": "8,200"
+        }
+      }
+    },
+    {
+      "path": "/vps/linux",
+      "tab": "Singapore VPS",
+      "index": 3,
+      "changes": {
+        "price": {
+          "old": "8,100",
+          "live": "8,200"
+        }
+      }
+    },
+    {
+      "path": "/vps/pakistan",
+      "tab": "default",
+      "index": 1,
+      "changes": {
+        "price": {
+          "old": "3,500",
+          "live": "3,300"
+        }
+      }
+    },
+    {
+      "path": "/vps/pakistan",
+      "tab": "default",
+      "index": 3,
+      "changes": {
+        "price": {
+          "old": "8,500",
+          "live": "8,000"
+        }
+      }
+    },
+    {
+      "path": "/vps/windows",
+      "tab": "default",
+      "index": 0,
+      "changes": {
+        "price": {
+          "old": "1,700",
+          "live": "2,300"
+        }
+      }
+    },
+    {
+      "path": "/vps/windows",
+      "tab": "default",
+      "index": 1,
+      "changes": {
+        "price": {
+          "old": "3,000",
+          "live": "3,300"
+        }
+      }
+    },
+    {
+      "path": "/vps/windows",
+      "tab": "default",
+      "index": 2,
+      "changes": {
+        "price": {
+          "old": "4,500",
+          "live": "6,500"
+        }
+      }
+    },
+    {
+      "path": "/vps/windows",
+      "tab": "default",
+      "index": 3,
+      "changes": {
+        "price": {
+          "old": "6,500",
+          "live": "8,000"
+        }
+      }
+    },
+    {
+      "path": "/vps/windows",
+      "tab": "Pakistan VPS",
+      "index": 0,
+      "changes": {
+        "price": {
+          "old": "1,700",
+          "live": "2,300"
+        }
+      }
+    },
+    {
+      "path": "/vps/windows",
+      "tab": "Pakistan VPS",
+      "index": 1,
+      "changes": {
+        "price": {
+          "old": "3,000",
+          "live": "3,300"
+        }
+      }
+    },
+    {
+      "path": "/vps/windows",
+      "tab": "Pakistan VPS",
+      "index": 2,
+      "changes": {
+        "price": {
+          "old": "4,500",
+          "live": "6,500"
+        }
+      }
+    },
+    {
+      "path": "/vps/windows",
+      "tab": "Pakistan VPS",
+      "index": 3,
+      "changes": {
+        "price": {
+          "old": "6,500",
+          "live": "8,000"
+        }
+      }
+    },
+    {
+      "path": "/vps/windows",
+      "tab": "USA VPS",
+      "index": 0,
+      "changes": {
+        "price": {
+          "old": "1,700",
+          "live": "1,600"
+        }
+      }
+    },
+    {
+      "path": "/vps/windows",
+      "tab": "UK VPS",
+      "index": 0,
+      "changes": {
+        "price": {
+          "old": "1,700",
+          "live": "1,800"
+        }
+      }
+    },
+    {
+      "path": "/vps/windows",
+      "tab": "UK VPS",
+      "index": 1,
+      "changes": {
+        "price": {
+          "old": "3,000",
+          "live": "3,200"
+        }
+      }
+    },
+    {
+      "path": "/vps/windows",
+      "tab": "UK VPS",
+      "index": 2,
+      "changes": {
+        "price": {
+          "old": "4,500",
+          "live": "4,800"
+        }
+      }
+    },
+    {
+      "path": "/vps/windows",
+      "tab": "UK VPS",
+      "index": 3,
+      "changes": {
+        "price": {
+          "old": "6,500",
+          "live": "8,000"
+        }
+      }
+    },
+    {
+      "path": "/vps/windows",
+      "tab": "Australia VPS",
+      "index": 0,
+      "changes": {
+        "specs": {
+          "old": [
+            "2 GB RAM",
+            "1 vCPU Cores",
+            "25 GB NVMe Storage"
+          ],
+          "live": [
+            "4 GB RAM",
+            "2 vCPU Cores",
+            "40 GB NVMe Storage"
+          ]
+        },
+        "price": {
+          "old": "2,200",
+          "live": "3,800"
+        }
+      }
+    },
+    {
+      "path": "/vps/windows",
+      "tab": "Australia VPS",
+      "index": 1,
+      "changes": {
+        "specs": {
+          "old": [
+            "4 GB RAM",
+            "2 vCPU Cores",
+            "40 GB NVMe Storage"
+          ],
+          "live": [
+            "8 GB RAM",
+            "4 vCPU Cores",
+            "60 GB NVMe Storage"
+          ]
+        },
+        "price": {
+          "old": "3,800",
+          "live": "5,600"
+        }
+      }
+    },
+    {
+      "path": "/vps/windows",
+      "tab": "Australia VPS",
+      "index": 2,
+      "changes": {
+        "specs": {
+          "old": [
+            "8 GB RAM",
+            "4 vCPU Cores",
+            "60 GB NVMe Storage"
+          ],
+          "live": [
+            "16 GB RAM",
+            "6 vCPU Cores",
+            "120 GB NVMe Storage"
+          ]
+        },
+        "price": {
+          "old": "5,600",
+          "live": "8,200"
+        }
+      }
+    },
+    {
+      "path": "/vps/windows",
+      "tab": "Canada VPS",
+      "index": 0,
+      "changes": {
+        "price": {
+          "old": "2,000",
+          "live": "1,800"
+        }
+      }
+    },
+    {
+      "path": "/vps/windows",
+      "tab": "Canada VPS",
+      "index": 1,
+      "changes": {
+        "price": {
+          "old": "3,500",
+          "live": "3,200"
+        }
+      }
+    },
+    {
+      "path": "/vps/windows",
+      "tab": "Canada VPS",
+      "index": 2,
+      "changes": {
+        "price": {
+          "old": "5,200",
+          "live": "5,500"
+        }
+      }
+    },
+    {
+      "path": "/vps/windows",
+      "tab": "Canada VPS",
+      "index": 3,
+      "changes": {
+        "price": {
+          "old": "7,400",
+          "live": "8,000"
+        }
+      }
+    },
+    {
+      "path": "/vps/windows",
+      "tab": "Dubai VPS",
+      "index": 0,
+      "changes": {
+        "specs": {
+          "old": [
+            "2 GB RAM",
+            "1 vCPU Cores",
+            "25 GB NVMe Storage"
+          ],
+          "live": [
+            "4 GB RAM",
+            "2 vCPU Cores",
+            "50 GB NVMe Storage"
+          ]
+        },
+        "price": {
+          "old": "1,900",
+          "live": "5,500"
+        }
+      }
+    },
+    {
+      "path": "/vps/windows",
+      "tab": "Dubai VPS",
+      "index": 1,
+      "changes": {
+        "specs": {
+          "old": [
+            "4 GB RAM",
+            "2 vCPU Cores",
+            "50 GB NVMe Storage"
+          ],
+          "live": [
+            "8 GB RAM",
+            "4 vCPU Cores",
+            "100 GB NVMe Storage"
+          ]
+        },
+        "price": {
+          "old": "3,200",
+          "live": "6,800"
+        }
+      }
+    },
+    {
+      "path": "/vps/windows",
+      "tab": "Dubai VPS",
+      "index": 2,
+      "changes": {
+        "specs": {
+          "old": [
+            "8 GB RAM",
+            "4 vCPU Cores",
+            "100 GB NVMe Storage"
+          ],
+          "live": [
+            "16 GB RAM",
+            "8 vCPU Cores",
+            "200 GB NVMe Storage"
+          ]
+        },
+        "price": {
+          "old": "4,800",
+          "live": "8,800"
+        }
+      }
+    },
+    {
+      "path": "/vps/windows",
+      "tab": "Germany VPS",
+      "index": 0,
+      "changes": {
+        "specs": {
+          "old": [
+            "2 GB RAM",
+            "1 vCPU Cores",
+            "25 GB NVMe Storage"
+          ],
+          "live": [
+            "4 GB RAM",
+            "2 vCPU Cores",
+            "25 GB NVMe Storage"
+          ]
+        },
+        "price": {
+          "old": "2,000",
+          "live": "3,500"
+        }
+      }
+    },
+    {
+      "path": "/vps/windows",
+      "tab": "Germany VPS",
+      "index": 1,
+      "changes": {
+        "specs": {
+          "old": [
+            "4 GB RAM",
+            "2 vCPU Cores",
+            "50 GB NVMe Storage"
+          ],
+          "live": [
+            "8 GB RAM",
+            "4 vCPU Cores",
+            "50 GB NVMe Storage"
+          ]
+        },
+        "price": {
+          "old": "3,500",
+          "live": "5,200"
+        }
+      }
+    },
+    {
+      "path": "/vps/windows",
+      "tab": "Germany VPS",
+      "index": 2,
+      "changes": {
+        "specs": {
+          "old": [
+            "8 GB RAM",
+            "4 vCPU Cores",
+            "100 GB NVMe Storage"
+          ],
+          "live": [
+            "16 GB RAM",
+            "6 vCPU Cores",
+            "100 GB NVMe Storage"
+          ]
+        },
+        "price": {
+          "old": "5,200",
+          "live": "9,000"
+        }
+      }
+    },
+    {
+      "path": "/vps/windows",
+      "tab": "Singapore VPS",
+      "index": 0,
+      "changes": {
+        "specs": {
+          "old": [
+            "2 GB RAM",
+            "1 vCPU Cores",
+            "25 GB NVMe Storage"
+          ],
+          "live": [
+            "4 GB RAM",
+            "2 vCPU Cores",
+            "50 GB NVMe Storage"
+          ]
+        },
+        "price": {
+          "old": "2,200",
+          "live": "3,800"
+        }
+      }
+    },
+    {
+      "path": "/vps/windows",
+      "tab": "Singapore VPS",
+      "index": 1,
+      "changes": {
+        "specs": {
+          "old": [
+            "4 GB RAM",
+            "2 vCPU Cores",
+            "50 GB NVMe Storage"
+          ],
+          "live": [
+            "8 GB RAM",
+            "4 vCPU Cores",
+            "100 GB NVMe Storage"
+          ]
+        },
+        "price": {
+          "old": "3,800",
+          "live": "5,600"
+        }
+      }
+    },
+    {
+      "path": "/vps/windows",
+      "tab": "Singapore VPS",
+      "index": 2,
+      "changes": {
+        "specs": {
+          "old": [
+            "8 GB RAM",
+            "4 vCPU Cores",
+            "100 GB NVMe Storage"
+          ],
+          "live": [
+            "16 GB RAM",
+            "8 vCPU Cores",
+            "200 GB NVMe Storage"
+          ]
+        },
+        "price": {
+          "old": "5,600",
+          "live": "8,500"
+        }
+      }
+    }
+  ],
+  "mismatches": [
+    {
+      "path": "/vps/singapore",
+      "tab": "default",
+      "old": 0,
+      "live": 4
+    }
+  ]
+}
