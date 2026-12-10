@@ -1,6 +1,7 @@
-# Source project deployment. Netlify installs npm dependencies before this build.
+
+# Source project deployment
 [build]
-  command = "npx playwright install --with-deps chromium && npm run build"
+  command = "npx playwright install chromium && npm run build"
   publish = "dist"
 
 [build.environment]
